@@ -1,0 +1,155 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Giulia Rocco": {
+      "orcid": "0000-0003-3577-7058",
+      "affiliations": [
+        {
+          "name": "University of Chieti-Pescara;"
+        }
+      ]
+    },
+    "Davide Di Censo": {
+      "orcid": "0000-0001-6116-607X",
+      "affiliations": [
+        {
+          "name": "G. d'Annunzio University of Chieti Pescara;"
+        }
+      ]
+    },
+    "Lucie Chalet": {
+      "orcid": "0000-0002-8783-984X",
+      "affiliations": [
+        {
+          "name": "University of Chieti-Pescara;"
+        }
+      ]
+    },
+    "Elizabeth Fear": {
+      "orcid": "0000-0002-0578-900X",
+      "affiliations": [
+        {
+          "name": "University of Chieti-Pescara;"
+        }
+      ]
+    },
+    "Sara Pomante": {
+      "orcid": "0009-0009-2465-3421",
+      "affiliations": [
+        {
+          "name": "University of Chieti-Pescara;"
+        }
+      ]
+    },
+    "Francesca Graziano": {
+      "orcid": "0009-0007-1609-5218",
+      "affiliations": [
+        {
+          "name": "University of Chieti-Pescara;"
+        }
+      ]
+    },
+    "Manuela Carriero": {
+      "orcid": "0009-0004-1489-0582",
+      "affiliations": [
+        {
+          "name": "University of Chieti-Pescara;"
+        }
+      ]
+    },
+    "Mauro Gianni Perrucci": {
+      "orcid": "0000-0002-5725-1623",
+      "affiliations": [
+        {
+          "name": "ITAB (Institute for Advanced Biomedical Technologies)"
+        }
+      ]
+    },
+    "David Perpetuini": {
+      "orcid": "0000-0003-1903-0501",
+      "affiliations": [
+        {
+          "name": "University of Chieti-Pescara;"
+        }
+      ]
+    },
+    "Richard G. Wise": {
+      "orcid": "0000-0003-1700-2144",
+      "affiliations": [
+        {
+          "name": "University of Chieti-Pescara;"
+        }
+      ]
+    },
+    "Antonio M. Chiarelli": {
+      "orcid": "0000-0002-5347-8417",
+      "affiliations": [
+        {
+          "name": "University of Chieti-Pescara;"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.64898/2026.08.10.743546",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000888",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000888",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Occipital fNIRS during visual checkerboard and breath-hold tasks inside MRI (Rocco et al. 2026)",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "537 MB (27 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains continuous-wave fNIRS recordings acquired concurrently with calibrated fMRI inside an MRI scanner. Occipital fNIRS was recorded in 13 healthy participants during a visual checkerboard stimulation task and a hypercapnic breath-hold challenge, with respiratory gas monitoring. The data are intended for comparing fNIRS signals with quantitative fMRI-derived indices of brain function in the visual cortex, and are provided in BIDS-NIRS format (SNIRF).",
+  "methods_description": "fNIRS data were recorded with an MR-compatible NIRx Borealis continuous-wave system (785 and 830 nm lasers, avalanche photodiode detectors) at about 14.8 Hz. 15 sources and 17 detectors on an EasyCap 10-5 cap covered the occipital lobe bilaterally, giving 54 long channels (21-42 mm) plus 8 short channels (8 mm). Each participant was scanned in a single session that also included gradient-echo and spin-echo BOLD and arterial spin labelling acquisitions.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "fMRI"
+    },
+    {
+      "term": "visual cortex"
+    },
+    {
+      "term": "hypercapnia"
+    },
+    {
+      "term": "breath-hold"
+    },
+    {
+      "term": "calibrated BOLD"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "d22e6f93010eadbd737da20d654426e6a808a6c66e79f557659c334dedf7b8a8"
+}
