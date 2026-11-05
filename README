@@ -1,0 +1,78 @@
+# DOMRIBrain: calibrated fMRI with concurrent fNIRS and respiratory gas monitoring during visual stimulation
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+# DOMRIBrain Calibrated fMRI with concurrent fNIRS and respiratory gas monitoring during visual stimulation and a hypercapnic breath-hold challenge. Each participant was scanned in a single session in which BOLD (gradient-echo and spin-echo) and arterial spin labelling images were acquired [...]
+
+## Source
+
+- Repository: other (:gin:giuliarocco/domribrain)
+- URL: https://gin.g-node.org/giuliarocco/DOMRIBrain
+- Creators (repository metadata): Giulia Rocco; Davide Di Censo; Lucie Chalet; Elizabeth Fear; Sara Pomante; Francesca Graziano; Manuela Carriero; Mauro Gianni Perrucci; David Perpetuini; Richard G. Wise; Antonio M. Chiarelli
+- Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- Associated paper: doi:10.64898/2026.08.10.743546 (A comparison of continuous-wave fNIRS with quantitative fMRI-derived indices of brain function in the visual cortex) [dataset config (reviewed)]
+
+## Contents of this copy
+
+- Recordings converted: 26 of 26 selected (snirf files in the release); subjects: 13; total duration: 4.856 h.
+- fNIRS recording files found by the census, by format: {'snirf': 26}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'svg': 834, 'nii.gz': 511, 'nii': 501, 'gii': 390, 'csv': 312, 'html': 279, '': 186, 'mat': 78, 'xml': 78, 'log': 15, 'png': 9, 'toml': 9, 'bidsignore': 6, 'sh': 6, 'gitignore': 3, 'sqlite': 3}. They stay available from the source repository.
+- Only the fNIRS part of the release is converted. Not converted: MRI (anat, func GE/SE BOLD, perf pCASL, fmap), physiological recordings (expired CO2/O2), derivatives/ (cat12, mprageise, mriqc, nirsqc channel-quality reports, siam), the release events.json files (their text is summarised under Events) and the archives master.zip / master.gin.zip (git-annex pointer stubs of the same tree, no data). A resting-state run was also acquired but is not part of the public release (release README 'Task organization'). They stay available from the source repository.
+- Tasks (BIDS task labels): breathhold, visual.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 785; 830.
+- Signal type: channels.tsv type/units/status of 26 runs are those stated by the source BIDS channels.tsv (the SNIRF dataType is kept as exported by the authors).
+
+## Participants
+
+- participants.tsv lists the 13 converted subjects. Columns age, sex, group come from the source participants.tsv or the recording file headers (13 subjects).
+- age, sex and group (all 'control') as in the release participants.tsv.
+- The preprint analyses 10 participants: sub-03, sub-09 and sub-10 were excluded by the authors for insufficient fNIRS data quality (release README 'Subjects'); all 13 are included here.
+- Census value, population: Healthy (source: paper (gold)).
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 26 of 26 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: events.tsv from the release's subject-level BIDS events files sub-XX/sub-XX_task-<task>_events.tsv (shared by func/, perf/ and nirs/ under the BIDS inheritance principle, release README 'Task details'); columns onset, duration, trial_type copied as released. The SNIRF stim groups of the release (two identical groups stim01 and stim1, both named '1', 10 events each) are kept in the SNIRF files as released; their onsets agree with events.tsv within one fNIRS sample (largest difference 0.061 s at 14.796 Hz over the 26 runs).
+
+## Data provenance
+
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Wavelengths (nm) | 785.0, 830.0 | release SNIRF files sub-*/nirs/*_nirs.snirf /nirs/probe/wavelengths (26 files) and channels.tsv wavelength_nominal | probe/wavelengths [785. 830.] | stated |
+| Sampling frequency (Hz) | 14.796401515151514 | release sidecars sub-*/nirs/*_nirs.json SamplingFrequency; SNIRF time step (median 1/dt = 14.7964 Hz in all 26 files) | "SamplingFrequency":14.796401515151514 | stated |
+| Device | NIRx Borealis (MR-compatible continuous-wave fNIRS; laser sources, avalanche ... | release sidecars sub-*/nirs/*_nirs.json (Manufacturer, ManufacturersModelName, SoftwareVersions, SourceType, DetectorType) | "Manufacturer":"NIRx Medizintechnik GmbH", "ManufacturersModelName":"Borealis", "SoftwareVersions":"Aurora 2023.9.6-16-gf9c9f66d", "SourceType":"LASER", "DetectorType":"APD" | stated |
+| Channel kinds | raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE), one channel per s... | release SNIRF measurementList dataType (1 in all 228 entries of every file) and channels.tsv | channels.tsv: S1-D1-785.0 NIRSCWAMPLITUDE S1 D1 785 V false | stated |
+| Channel layout | 15 sources and 25 detectors (17 long-channel detectors + 8 short-separation d... | release README 'Apparatus' and sidecars (NIRSSourceOptodeCount 15, NIRSDetectorOptodeCount 25, ShortChannelCount 16, NIRSChannelCount 228) | README: "15 sources and 17 detectors on an EasyCap 10-5 cap, positioned to cover the occipital lobe bilaterally, giving 54 long channels (source-detector distances 21-42 mm) plus 8 short channels (8 mm) ... channels.tsv enumerates all 114 possible pairs (228 entries, one per pair per wavelength at 785 nm and 830 nm)" | stated |
+
+- Wavelengths (nm): paper agrees: the associated preprint (Rocco G. et al. 2026, bioRxiv; DOI in dataset_description ReferencesAndLinks), Methods 2.3 fNIRS: "The source wavelengths were 785 and 830 nm."
+- Sampling frequency (Hz): paper: "The sampling frequency was 14.8 Hz."
+- Device: paper: "fNIRS data were simultaneously recorded using the NIRx Borealis (NIRx Medical Technologies, Berlin, Germany), a continuous-wave fNIRS device with MR-compatible laser sources and avalanche photodiode detectors."
+- Channel kinds: channels.tsv of the release states unit V
+- Channel layout: paper: "54 long channels (with source-detector distances ranging from 21 to 42 mm) were acquired, employing in total 15 sources and 17 detectors. 8 sources were used to provide short channels (source-detector distance = 8 mm)."
+
+## Optode positions
+
+- optodes.tsv and coordsystem.json are copied from the source BIDS sidecars (coordinate system and units as stated there). The probe positions inside the SNIRF files are in another frame and are left as released; use the BIDS sidecars for the positions.
+- Census position class: (e) none.
+
+## Events
+
+- 260 events over all runs, one events.tsv per run with events. For 26 runs the events come from release files other than the recording file or from the schedule the release states (see the notes below); the SNIRF stim groups are kept as in the source.
+- 260 stimulus rows repeat another row exactly (the source files carry duplicate stim groups, as Homer3 exports do); each event is listed once in events.tsv. The SNIRF files keep the source stim groups.
+- trial_type is the release code 1 (the single trial type of each task). task-visual: onset of a 31.8 s block of a flickering checkerboard reversing at 2 Hz (10 blocks, 30 s fixation rest between blocks, 30 s initial baseline). task-breathhold: onset of a 20 s end-expiration breath-hold (10 holds on a 60 s cycle, 60 s initial baseline). Release events.json: 'visual - the single trial type recorded for this task, 31.8s duration'; value = TTL trigger value at the event onset. Both tasks were recorded in one session, breath-hold first, then visual (README 'Task organization').
+- Condition labels found by the census (in the release files; not necessarily in events.tsv): 1.
+
+## Known gaps
+
+- channels.tsv lists all 114 source-detector pairs of the SNIRF files (228 entries, 785 and 830 nm); the intended montage is 54 long channels (21-42 mm) plus 8 short channels (8 mm) = 62 pairs, the other 52 pairs exceed 45 mm (release README 'Apparatus').
+- optode positions: digitised (Polhemus) for one representative participant only and co-registered to each participant's MRI head surface (release coordsystem.json FiducialsDescription).
+

@@ -1,0 +1,66 @@
+{
+  "TaskName": "breathhold",
+  "SamplingFrequency": 14.7964,
+  "NIRSChannelCount": 228,
+  "NIRSSourceOptodeCount": 15,
+  "NIRSDetectorOptodeCount": 25,
+  "RecordingDuration": 667.054,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        785.0,
+        830.0
+      ],
+      "Confidence": "stated",
+      "Source": "release SNIRF files sub-*/nirs/*_nirs.snirf /nirs/probe/wavelengths (26 files) and channels.tsv wavelength_nominal",
+      "Quote": "probe/wavelengths [785. 830.]",
+      "Note": "paper agrees: the associated preprint (Rocco G. et al. 2026, bioRxiv; DOI in dataset_description ReferencesAndLinks), Methods 2.3 fNIRS: \"The source wavelengths were 785 and 830 nm.\""
+    },
+    "sampling_frequency": {
+      "Value": 14.796401515151514,
+      "Confidence": "stated",
+      "Source": "release sidecars sub-*/nirs/*_nirs.json SamplingFrequency; SNIRF time step (median 1/dt = 14.7964 Hz in all 26 files)",
+      "Quote": "\"SamplingFrequency\":14.796401515151514",
+      "Note": "paper: \"The sampling frequency was 14.8 Hz.\""
+    },
+    "device": {
+      "Value": "NIRx Borealis (MR-compatible continuous-wave fNIRS; laser sources, avalanche photodiode detectors), Aurora 2023.9.6",
+      "Confidence": "stated",
+      "Source": "release sidecars sub-*/nirs/*_nirs.json (Manufacturer, ManufacturersModelName, SoftwareVersions, SourceType, DetectorType)",
+      "Quote": "\"Manufacturer\":\"NIRx Medizintechnik GmbH\", \"ManufacturersModelName\":\"Borealis\", \"SoftwareVersions\":\"Aurora 2023.9.6-16-gf9c9f66d\", \"SourceType\":\"LASER\", \"DetectorType\":\"APD\"",
+      "Note": "paper: \"fNIRS data were simultaneously recorded using the NIRx Borealis (NIRx Medical Technologies, Berlin, Germany), a continuous-wave fNIRS device with MR-compatible laser sources and avalanche photodiode detectors.\""
+    },
+    "channel_kinds": {
+      "Value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE), one channel per source-detector pair and wavelength; values unchanged from the release SNIRF files",
+      "Confidence": "stated",
+      "Source": "release SNIRF measurementList dataType (1 in all 228 entries of every file) and channels.tsv",
+      "Quote": "channels.tsv: S1-D1-785.0\tNIRSCWAMPLITUDE\tS1\tD1\t785\tV\tfalse",
+      "Note": "channels.tsv of the release states unit V"
+    },
+    "layout": {
+      "Value": "15 sources and 25 detectors (17 long-channel detectors + 8 short-separation detectors) on an EasyCap 10-5 cap over the occipital lobe bilaterally; 114 source-detector pairs stored (228 channels), of which 54 long (21-42 mm) + 8 short (8 mm) = 62 form the intended montage",
+      "Confidence": "stated",
+      "Source": "release README 'Apparatus' and sidecars (NIRSSourceOptodeCount 15, NIRSDetectorOptodeCount 25, ShortChannelCount 16, NIRSChannelCount 228)",
+      "Quote": "README: \"15 sources and 17 detectors on an EasyCap 10-5 cap, positioned to cover the occipital lobe bilaterally, giving 54 long channels (source-detector distances 21-42 mm) plus 8 short channels (8 mm) ... channels.tsv enumerates all 114 possible pairs (228 entries, one per pair per wavelength at 785 nm and 830 nm)\"",
+      "Note": "paper: \"54 long channels (with source-detector distances ranging from 21 to 42 mm) were acquired, employing in total 15 sources and 17 detectors. 8 sources were used to provide short channels (source-detector distance = 8 mm).\""
+    }
+  },
+  "InstitutionName": "University G. D’Annunzio of Chieti-Pescara",
+  "InstitutionAddress": "Via Luigi Polacchi 11, 66100 Chieti, Italy",
+  "InstitutionalDepartmentName": "Department of Neuroscience, Imaging and Clinical Sciences",
+  "TaskDescription": "alternated cycles of post-expiratory breath-holds and normal respiration",
+  "Instructions": "look at the instructions in the center of the screen that indicate when to start inhaling, exhaling, hold the breath and then go back to normal respiration",
+  "ACCELChannelCount": 0,
+  "ManufacturersModelName": "Borealis",
+  "SoftwareVersions": "Aurora 2023.9.6-16-gf9c9f66d",
+  "CapManufacturer": "EasyCap",
+  "CapManufacturersModelName": "10-5 cap",
+  "SourceType": "LASER",
+  "DetectorType": "APD",
+  "ShortChannelCount": 16,
+  "NIRSPlacementScheme": "n/a",
+  "HardwareFilters": "n/a",
+  "SubjectArtefactDescription": "n/a"
+}

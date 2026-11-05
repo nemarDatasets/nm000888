@@ -1,0 +1,50 @@
+{
+  "facts": {
+    "wavelengths": {
+      "value": [
+        785.0,
+        830.0
+      ],
+      "confidence": "stated",
+      "source": "release SNIRF files sub-*/nirs/*_nirs.snirf /nirs/probe/wavelengths (26 files) and channels.tsv wavelength_nominal",
+      "quote": "probe/wavelengths [785. 830.]",
+      "note": "paper agrees: the associated preprint (Rocco G. et al. 2026, bioRxiv; DOI in dataset_description ReferencesAndLinks), Methods 2.3 fNIRS: \"The source wavelengths were 785 and 830 nm.\""
+    },
+    "sampling_frequency": {
+      "value": 14.796401515151514,
+      "confidence": "stated",
+      "source": "release sidecars sub-*/nirs/*_nirs.json SamplingFrequency; SNIRF time step (median 1/dt = 14.7964 Hz in all 26 files)",
+      "quote": "\"SamplingFrequency\":14.796401515151514",
+      "note": "paper: \"The sampling frequency was 14.8 Hz.\""
+    },
+    "device": {
+      "value": "NIRx Borealis (MR-compatible continuous-wave fNIRS; laser sources, avalanche photodiode detectors), Aurora 2023.9.6",
+      "confidence": "stated",
+      "source": "release sidecars sub-*/nirs/*_nirs.json (Manufacturer, ManufacturersModelName, SoftwareVersions, SourceType, DetectorType)",
+      "quote": "\"Manufacturer\":\"NIRx Medizintechnik GmbH\", \"ManufacturersModelName\":\"Borealis\", \"SoftwareVersions\":\"Aurora 2023.9.6-16-gf9c9f66d\", \"SourceType\":\"LASER\", \"DetectorType\":\"APD\"",
+      "note": "paper: \"fNIRS data were simultaneously recorded using the NIRx Borealis (NIRx Medical Technologies, Berlin, Germany), a continuous-wave fNIRS device with MR-compatible laser sources and avalanche photodiode detectors.\""
+    },
+    "channel_kinds": {
+      "value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE), one channel per source-detector pair and wavelength; values unchanged from the release SNIRF files",
+      "confidence": "stated",
+      "source": "release SNIRF measurementList dataType (1 in all 228 entries of every file) and channels.tsv",
+      "quote": "channels.tsv: S1-D1-785.0\tNIRSCWAMPLITUDE\tS1\tD1\t785\tV\tfalse",
+      "note": "channels.tsv of the release states unit V"
+    },
+    "layout": {
+      "value": "15 sources and 25 detectors (17 long-channel detectors + 8 short-separation detectors) on an EasyCap 10-5 cap over the occipital lobe bilaterally; 114 source-detector pairs stored (228 channels), of which 54 long (21-42 mm) + 8 short (8 mm) = 62 form the intended montage",
+      "confidence": "stated",
+      "source": "release README 'Apparatus' and sidecars (NIRSSourceOptodeCount 15, NIRSDetectorOptodeCount 25, ShortChannelCount 16, NIRSChannelCount 228)",
+      "quote": "README: \"15 sources and 17 detectors on an EasyCap 10-5 cap, positioned to cover the occipital lobe bilaterally, giving 54 long channels (source-detector distances 21-42 mm) plus 8 short channels (8 mm) ... channels.tsv enumerates all 114 possible pairs (228 entries, one per pair per wavelength at 785 nm and 830 nm)\"",
+      "note": "paper: \"54 long channels (with source-detector distances ranging from 21 to 42 mm) were acquired, employing in total 15 sources and 17 detectors. 8 sources were used to provide short channels (source-detector distance = 8 mm).\""
+    }
+  },
+  "confidence_classes": {
+    "stated": "stated by the data release",
+    "paper": "stated by the associated paper",
+    "device-spec": "from the device specification, not the dataset",
+    "software-convention": "from the documented export convention of the software, not the dataset",
+    "derived-from-data": "derived from the data, not stated by the release"
+  },
+  "rule": "Find missing facts in the release, paper, device specification, software convention or data; record source, quote and confidence; never invent a value"
+}

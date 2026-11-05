@@ -1,0 +1,31 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "Brainstorm/NIRSTORM Subject Coordinate System (SCS): origin at the midpoint between LPA and RPA, positive x-axis toward the nasion (anterior), z-axis orthogonal to the LPA-RPA-NAS plane pointing superior, y-axis completing the right-handed system. Positions coregistered to each subject's individual T1w MRI.",
+  "NIRSCoordinateProcessingDescription": "surface_projection",
+  "FiducialsDescription": "Optode positions digitized with Polhemus for one representative subject only, then co-registered to each individual subject's MRI-derived head surface in NIRSTORM via rigid rotation/translation followed by projection onto the subject's scalp surface.",
+  "FiducialsCoordinates": {
+    "NAS": [
+      102.03986500000006,
+      -2.461246024289557e-22,
+      4.0389678347315804e-22
+    ],
+    "LPA": [
+      0.49724961093888387,
+      71.98721611236525,
+      -2.401069442519891e-16
+    ],
+    "RPA": [
+      -0.49724961093888387,
+      -71.98721611236525,
+      2.892886477819486e-16
+    ]
+  },
+  "FiducialsCoordinateSystem": "Other",
+  "FiducialsCoordinateUnits": "mm",
+  "FiducialsCoordinateSystemDescription": "Brainstorm/NIRSTORM Subject Coordinate System (SCS): origin at the midpoint between LPA and RPA, positive x-axis toward the nasion (anterior), z-axis orthogonal to the LPA-RPA-NAS plane pointing superior, y-axis completing the right-handed system. Positions coregistered to each subject's individual T1w MRI.",
+  "AnatomicalLandmarkCoordinates": {},
+  "AnatomicalLandmarkCoordinateSystem": "Other",
+  "AnatomicalLandmarkCoordinateUnits": "mm",
+  "AnatomicalLandmarkCoordinateSystemDescription": "Brainstorm/NIRSTORM Subject Coordinate System (SCS): origin at the midpoint between LPA and RPA, positive x-axis toward the nasion (anterior), z-axis orthogonal to the LPA-RPA-NAS plane pointing superior, y-axis completing the right-handed system. Positions coregistered to each subject's individual T1w MRI."
+}

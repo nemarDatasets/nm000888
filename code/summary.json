@@ -1,0 +1,12 @@
+{
+  "id": "gin_giuliarocco_domribrain",
+  "cid": ":gin:giuliarocco/domribrain",
+  "format": "snirf",
+  "n_selected": 26,
+  "n_ok": 26,
+  "n_fail": 0,
+  "subjects": 13,
+  "hours": 4.856,
+  "rt_all": true,
+  "converter_commit": "dd4a9387d6"
+}

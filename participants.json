@@ -1,0 +1,22 @@
+{
+  "participant_id": {
+    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+  },
+  "age": {
+    "Description": "age of the participant",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "sex of the participant as reported by the participant",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "group": {
+    "Description": "experimental group the participant belonged to",
+    "Levels": {
+      "control": "control"
+    }
+  }
+}

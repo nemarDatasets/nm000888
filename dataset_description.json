@@ -1,0 +1,37 @@
+{
+  "Name": "Occipital fNIRS during visual checkerboard and breath-hold tasks inside MRI (Rocco et al. 2026)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Giulia Rocco",
+    "Davide Di Censo",
+    "Lucie Chalet",
+    "Elizabeth Fear",
+    "Sara Pomante",
+    "Francesca Graziano",
+    "Manuela Carriero",
+    "Mauro Gianni Perrucci",
+    "David Perpetuini",
+    "Richard G. Wise",
+    "Antonio M. Chiarelli"
+  ],
+  "ReferencesAndLinks": [
+    "https://gin.g-node.org/giuliarocco/DOMRIBrain",
+    "https://doi.org/10.64898/2026.08.10.743546"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "dd4a9387d6",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://gin.g-node.org/giuliarocco/DOMRIBrain"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.64898/2026.08.10.743546)."
+}
