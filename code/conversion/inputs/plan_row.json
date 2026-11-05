@@ -1,0 +1,18 @@
+{
+ "id": "gin_giuliarocco_domribrain",
+ "cid": ":gin:giuliarocco/domribrain",
+ "decision": "convert",
+ "reason": "goal300 unblock (local copy exists)",
+ "family": "other",
+ "fam_order": "6",
+ "hours": "3.73",
+ "participants": "10",
+ "format": "json:415,svg:286,:274,nii:244,nii.gz:218,tsv:158,gii:130,csv:104",
+ "device": "unknown",
+ "licence": "unknown",
+ "size_gb": "0.7",
+ "n_files": "2059",
+ "bids_compliant": "unknown",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/gin_giuliarocco_domribrain",
+ "title": "Calibrated fMRI"
+}

@@ -76,3 +76,10 @@ Acquisition facts that the recording files do not state, with where each value c
 - channels.tsv lists all 114 source-detector pairs of the SNIRF files (228 entries, 785 and 830 nm); the intended montage is 54 long channels (21-42 mm) plus 8 short channels (8 mm) = 62 pairs, the other 52 pairs exceed 45 mm (release README 'Apparatus').
 - optode positions: digitised (Polhemus) for one representative participant only and co-registered to each participant's MRI head surface (release coordsystem.json FiducialsDescription).
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/other_gin_giuliarocco_domribrain/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+- Paper (not included as PDF: licence/availability): https://doi.org/10.64898/2026.08.10.743546

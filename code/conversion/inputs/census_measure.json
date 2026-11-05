@@ -1,0 +1,1271 @@
+{
+ "cid": ":gin:giuliarocco/domribrain",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/gin_giuliarocco_domribrain",
+ "time": "2026-11-05T20:39:46Z",
+ "recordings": [
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-01/nirs/sub-01_task-breathhold_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-01/nirs/sub-01_task-visual_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-02/nirs/sub-02_task-breathhold_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-02/nirs/sub-02_task-visual_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-03/nirs/sub-03_task-breathhold_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-03/nirs/sub-03_task-visual_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-04/nirs/sub-04_task-breathhold_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-04/nirs/sub-04_task-visual_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-05/nirs/sub-05_task-breathhold_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-05/nirs/sub-05_task-visual_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-06/nirs/sub-06_task-breathhold_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-06/nirs/sub-06_task-visual_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-07/nirs/sub-07_task-breathhold_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-07/nirs/sub-07_task-visual_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-08/nirs/sub-08_task-breathhold_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-08/nirs/sub-08_task-visual_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-09/nirs/sub-09_task-breathhold_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-09/nirs/sub-09_task-visual_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-10/nirs/sub-10_task-breathhold_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-10/nirs/sub-10_task-visual_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-11/nirs/sub-11_task-breathhold_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-11/nirs/sub-11_task-visual_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-12/nirs/sub-12_task-breathhold_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-12/nirs/sub-12_task-visual_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-13/nirs/sub-13_task-breathhold_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "path": "master.zip!domribrain/sub-13/nirs/sub-13_task-visual_nirs.snirf",
+   "size": 63,
+   "error": "OSError('Unable to synchronously open file (file signature not found)')"
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9872,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "6d48996773fa48f5",
+   "duration_s": 667.189316320186,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-03/nirs/sub-03_task-breathhold_nirs.snirf",
+   "size": 22174024
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9936,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "f2a9a957c977719d",
+   "duration_s": 671.5146927631046,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-03/nirs/sub-03_task-visual_nirs.snirf",
+   "size": 22291272
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9965,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "fee45b3c21cd0233",
+   "duration_s": 673.474628963802,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-04/nirs/sub-04_task-visual_nirs.snirf",
+   "size": 22344400
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9895,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "dee21e3cd2124989",
+   "duration_s": 668.7437484793599,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-04/nirs/sub-04_task-breathhold_nirs.snirf",
+   "size": 22216160
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9966,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "08db7925a7724805",
+   "duration_s": 673.5422129707226,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-07/nirs/sub-07_task-visual_nirs.snirf",
+   "size": 22346232
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9897,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "295e9f1e60702942",
+   "duration_s": 668.878916493201,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-07/nirs/sub-07_task-breathhold_nirs.snirf",
+   "size": 22219824
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10025,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "87937f73f6b5fdd0",
+   "duration_s": 677.5296693790382,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-11/nirs/sub-11_task-visual_nirs.snirf",
+   "size": 22454320
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10071,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "a821fa03b2eacebb",
+   "duration_s": 680.6385336973858,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-11/nirs/sub-11_task-breathhold_nirs.snirf",
+   "size": 22538592
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9986,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "0b9872002da5f6ec",
+   "duration_s": 674.8938931091346,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-01/nirs/sub-01_task-breathhold_nirs.snirf",
+   "size": 22382872
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9887,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "ba8daa4611e681ad",
+   "duration_s": 668.2030764239951,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-01/nirs/sub-01_task-visual_nirs.snirf",
+   "size": 22201504
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10128,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "7c98605ceb077814",
+   "duration_s": 684.4908220918602,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-10/nirs/sub-10_task-visual_nirs.snirf",
+   "size": 22643016
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10025,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "08a7c70eb158b82e",
+   "duration_s": 677.5296693790382,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-10/nirs/sub-10_task-breathhold_nirs.snirf",
+   "size": 22454320
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9882,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "5a62e30a20082860",
+   "duration_s": 667.865156389392,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-06/nirs/sub-06_task-breathhold_nirs.snirf",
+   "size": 22192344
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9929,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "3614cca19be297a1",
+   "duration_s": 671.0416047146604,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-06/nirs/sub-06_task-visual_nirs.snirf",
+   "size": 22278448
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9861,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "0e7f3e3270786dad",
+   "duration_s": 666.4458922440593,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-08/nirs/sub-08_task-breathhold_nirs.snirf",
+   "size": 22153872
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9930,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "5caddd3865006f27",
+   "duration_s": 671.109188721581,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-08/nirs/sub-08_task-visual_nirs.snirf",
+   "size": 22280280
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9850,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "089948b2294fd2a2",
+   "duration_s": 665.7024681679327,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-12/nirs/sub-12_task-visual_nirs.snirf",
+   "size": 22133720
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9849,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "ed93f894c4fa1ae1",
+   "duration_s": 665.6348841610121,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-12/nirs/sub-12_task-breathhold_nirs.snirf",
+   "size": 22131888
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10104,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "e8b51e2bb9c2a260",
+   "duration_s": 682.8688059257657,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-02/nirs/sub-02_task-visual_nirs.snirf",
+   "size": 22599048
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9889,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "87dc735e17a2ecfc",
+   "duration_s": 668.3382444378362,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-02/nirs/sub-02_task-breathhold_nirs.snirf",
+   "size": 22205168
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10035,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "027ea50bac6b42bb",
+   "duration_s": 678.2055094482441,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-05/nirs/sub-05_task-breathhold_nirs.snirf",
+   "size": 22472640
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 10126,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "eaa4c02ff89c610f",
+   "duration_s": 684.3556540780189,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-05/nirs/sub-05_task-visual_nirs.snirf",
+   "size": 22639352
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9893,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "d5e94cdff6daa717",
+   "duration_s": 668.6085804655187,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-13/nirs/sub-13_task-visual_nirs.snirf",
+   "size": 22212496
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9823,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "50b06e2eefc0f570",
+   "duration_s": 663.8776999810765,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-13/nirs/sub-13_task-breathhold_nirs.snirf",
+   "size": 22084256
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9870,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "12e5a501f9f00c9e",
+   "duration_s": 667.0541483063448,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-09/nirs/sub-09_task-breathhold_nirs.snirf",
+   "size": 22170360
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 9985,
+   "n_series": 228,
+   "fs": 14.7964,
+   "fp": "c6a581487c4addfb",
+   "duration_s": 674.826309102214,
+   "n_pairs": 114,
+   "n_sources": 15,
+   "n_detectors": 25,
+   "wavelengths": [
+    785.0,
+    830.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "1"
+   ],
+   "n_events": 20,
+   "path": "sub-09/nirs/sub-09_task-visual_nirs.snirf",
+   "size": 22381040
+  }
+ ],
+ "sidecars": [
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 674.82624,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "breathhold",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-01/nirs/sub-01_task-breathhold_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 668.135424,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "visual",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-01/nirs/sub-01_task-visual_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 668.2705919999999,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "breathhold",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-02/nirs/sub-02_task-breathhold_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 682.8011519999999,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "visual",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-02/nirs/sub-02_task-visual_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 667.121664,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "breathhold",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-03/nirs/sub-03_task-breathhold_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 671.44704,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "visual",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-03/nirs/sub-03_task-visual_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 668.6760959999999,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "breathhold",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-04/nirs/sub-04_task-breathhold_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 673.406976,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "visual",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-04/nirs/sub-04_task-visual_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 678.1378559999999,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "breathhold",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-05/nirs/sub-05_task-breathhold_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 684.2879999999999,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "visual",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-05/nirs/sub-05_task-visual_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 667.7975039999999,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "breathhold",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-06/nirs/sub-06_task-breathhold_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 670.9739519999999,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "visual",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-06/nirs/sub-06_task-visual_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 668.8112639999999,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "breathhold",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-07/nirs/sub-07_task-breathhold_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 673.47456,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "visual",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-07/nirs/sub-07_task-visual_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 666.37824,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "breathhold",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-08/nirs/sub-08_task-breathhold_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 671.0415359999998,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "visual",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-08/nirs/sub-08_task-visual_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 666.986496,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "breathhold",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-09/nirs/sub-09_task-breathhold_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 674.758656,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "visual",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-09/nirs/sub-09_task-visual_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 677.462016,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "breathhold",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-10/nirs/sub-10_task-breathhold_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 684.4231679999999,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "visual",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-10/nirs/sub-10_task-visual_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 680.57088,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "breathhold",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-11/nirs/sub-11_task-breathhold_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 677.462016,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "visual",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-11/nirs/sub-11_task-visual_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 665.5672319999999,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "breathhold",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-12/nirs/sub-12_task-breathhold_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 665.634816,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "visual",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-12/nirs/sub-12_task-visual_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 663.810048,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "breathhold",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-13/nirs/sub-13_task-breathhold_nirs.json"
+  },
+  {
+   "SamplingFrequency": 14.796401515151514,
+   "RecordingDuration": 668.540928,
+   "NIRSChannelCount": 228,
+   "NIRSSourceOptodeCount": 15,
+   "NIRSDetectorOptodeCount": 25,
+   "Manufacturer": "NIRx Medizintechnik GmbH",
+   "ManufacturersModelName": "Borealis",
+   "TaskName": "visual",
+   "ACCELChannelCount": 0,
+   "path": "master.zip!domribrain/sub-13/nirs/sub-13_task-visual_nirs.json"
+  }
+ ],
+ "participants": [
+  {
+   "n": 13,
+   "ages": [
+    37.0,
+    33.0,
+    34.0,
+    23.0,
+    23.0,
+    27.0,
+    24.0,
+    25.0,
+    21.0,
+    22.0,
+    21.0,
+    40.0,
+    37.0
+   ],
+   "groups": {
+    "control": 13
+   },
+   "path": "participants.tsv"
+  },
+  {
+   "n": 13,
+   "ages": [
+    37.0,
+    33.0,
+    34.0,
+    23.0,
+    23.0,
+    27.0,
+    24.0,
+    25.0,
+    21.0,
+    22.0,
+    21.0,
+    40.0,
+    37.0
+   ],
+   "groups": {
+    "control": 13
+   },
+   "path": "master.zip!domribrain/participants.tsv"
+  },
+  {
+   "n": 13,
+   "ages": [
+    37.0,
+    33.0,
+    34.0,
+    23.0,
+    23.0,
+    27.0,
+    24.0,
+    25.0,
+    21.0,
+    22.0,
+    21.0,
+    40.0,
+    37.0
+   ],
+   "groups": {
+    "control": 13
+   },
+   "path": "master.gin.zip!/data/tmp/uploads/archives/domribrain/participants.tsv"
+  }
+ ],
+ "channels_tsv": [],
+ "events_types": {
+  "1": 780
+ },
+ "errors": [],
+ "exts": {
+  "json": 1239,
+  "svg": 834,
+  "tsv": 546,
+  "nii.gz": 511,
+  "nii": 501,
+  "gii": 390,
+  "csv": 312,
+  "html": 279,
+  "": 186,
+  "mat": 78,
+  "xml": 78,
+  "snirf": 78,
+  "txt": 42,
+  "log": 15,
+  "png": 9,
+  "toml": 9,
+  "bidsignore": 6,
+  "sh": 6,
+  "md": 3,
+  "gitignore": 3,
+  "sqlite": 3
+ },
+ "n_files": 1446,
+ "bytes": 2681649666,
+ "n_entries": 5128,
+ "bids_dirs": [
+  "anat",
+  "fmap",
+  "func",
+  "nirs"
+ ],
+ "dup_skipped": 676,
+ "kind_counts": {
+  "readme": 21,
+  "participants": 3,
+  "generic": 299,
+  "nirs_json": 26,
+  "snirf": 52,
+  "events": 78
+ },
+ "state": "measured",
+ "seconds": 12.2,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

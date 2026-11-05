@@ -1,0 +1,46 @@
+{
+ "id": "gin_giuliarocco_domribrain",
+ "cid": ":gin:giuliarocco/domribrain",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 131,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 130,
+   "warning:JSON_KEY_RECOMMENDED": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 26,
+  "ok": 26,
+  "data_exact": 26,
+  "n_times_ok": 26,
+  "time_equal": 26,
+  "mne_ok": 26
+ },
+ "events": {
+  "expected": 260,
+  "tsv": 260,
+  "src_stim_rows": 520,
+  "duplicate_rows": 260,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 138,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 138,
+ "bytes": 563525307,
+ "subjects": 13,
+ "hours": 4.856,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

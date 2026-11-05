@@ -1,0 +1,31 @@
+{
+ "formats": [
+  "snirf"
+ ],
+ "include_regex": "^sub-\\d+/nirs/sub-\\d+_task-(?:visual|breathhold)_nirs\\.snirf$",
+ "subjects_expected": 13,
+ "subjects_evidence": "release participants.tsv lists sub-01..sub-13, each with sub-XX/nirs/sub-XX_task-visual_nirs.snirf and sub-XX_task-breathhold_nirs.snirf (26 SNIRF files); README: 'All 13 are released here. The preprint analyses 10 of them'; paper (Rocco et al. 2026, bioRxiv, Methods 2.1): 'Thirteen healthy subjects (two female, age = 28.2 +/- 7.0) were recruited'",
+ "paper_doi": "10.64898/2026.08.10.743546",
+ "optodes_from_source": true,
+ "events_file": {
+  "from": "^(sub-\\d+)/nirs/(sub-\\d+_task-[a-z]+)_nirs\\.snirf$",
+  "to": "\\1/\\2_events.tsv",
+  "format": "table",
+  "skip_header": 1,
+  "onset_col": 0,
+  "duration_col": 1,
+  "code_col": 2,
+  "replace_stim": true
+ },
+ "events_source_note": "events.tsv from the release's subject-level BIDS events files sub-XX/sub-XX_task-<task>_events.tsv (shared by func/, perf/ and nirs/ under the BIDS inheritance principle, release README 'Task details'); columns onset, duration, trial_type copied as released. The SNIRF stim groups of the release (two identical groups stim01 and stim1, both named '1', 10 events each) are kept in the SNIRF files as released; their onsets agree with events.tsv within one fNIRS sample (largest difference 0.061 s at 14.796 Hz over the 26 runs)",
+ "events_note": "trial_type is the release code 1 (the single trial type of each task). task-visual: onset of a 31.8 s block of a flickering checkerboard reversing at 2 Hz (10 blocks, 30 s fixation rest between blocks, 30 s initial baseline). task-breathhold: onset of a 20 s end-expiration breath-hold (10 holds on a 60 s cycle, 60 s initial baseline). Release events.json: 'visual - the single trial type recorded for this task, 31.8s duration'; value = TTL trigger value at the event onset. Both tasks were recorded in one session, breath-hold first, then visual (README 'Task organization').",
+ "participants_note": [
+  "age, sex and group (all 'control') as in the release participants.tsv.",
+  "The preprint analyses 10 participants: sub-03, sub-09 and sub-10 were excluded by the authors for insufficient fNIRS data quality (release README 'Subjects'); all 13 are included here."
+ ],
+ "not_converted_note": "Only the fNIRS part of the release is converted. Not converted: MRI (anat, func GE/SE BOLD, perf pCASL, fmap), physiological recordings (expired CO2/O2), derivatives/ (cat12, mprageise, mriqc, nirsqc channel-quality reports, siam), the release events.json files (their text is summarised under Events) and the archives master.zip / master.gin.zip (git-annex pointer stubs of the same tree, no data). A resting-state run was also acquired but is not part of the public release (release README 'Task organization'). They stay available from the source repository.",
+ "known_gaps": [
+  "channels.tsv lists all 114 source-detector pairs of the SNIRF files (228 entries, 785 and 830 nm); the intended montage is 54 long channels (21-42 mm) plus 8 short channels (8 mm) = 62 pairs, the other 52 pairs exceed 45 mm (release README 'Apparatus')",
+  "optode positions: digitised (Polhemus) for one representative participant only and co-registered to each participant's MRI head surface (release coordsystem.json FiducialsDescription)"
+ ]
+}

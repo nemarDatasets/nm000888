@@ -1,0 +1,61 @@
+{
+ "id": "gin_giuliarocco_domribrain",
+ "qc_version": "qc-1",
+ "n_recordings": 26,
+ "n_read": 26,
+ "channels_per_recording": {
+  "228": 26
+ },
+ "n_subjects": 13,
+ "recordings_per_subject": {
+  "2": 13
+ },
+ "channels_per_subject_max": {
+  "228": 13
+ },
+ "sources_used": {
+  "15": 26
+ },
+ "detectors_used": {
+  "25": 26
+ },
+ "sd_pairs": {
+  "114": 26
+ },
+ "wavelengths": {
+  "785,830": 26
+ },
+ "channel_types_total": {
+  "raw": 5928
+ },
+ "channel_type_sets": {
+  "raw:228": 26
+ },
+ "short_pairs": {
+  "16": 26
+ },
+ "short_how": {
+  "channels.tsv short_channel": 26
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [],
+ "n_outlier_recordings": 0,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 5928,
+  "pct_channels_flat_gt50": 0.0,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.0,
+  "sci_median_of_recordings": 0.714646,
+  "cardiac_frac_median_of_recordings": 0.182028,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}
