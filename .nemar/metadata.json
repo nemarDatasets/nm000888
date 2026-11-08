@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Occipital fNIRS during visual checkerboard and breath-hold tasks inside MRI (Rocco et al. 2026)",
-  "description": "This dataset contains continuous-wave fNIRS recordings acquired concurrently inside an MRI scanner with calibrated fMRI and respiratory gas monitoring. Occipital cortex activity was measured in 13 healthy participants during a visual checkerboard task and a hypercapnic breath-hold challenge. The data are provided in BIDS-NIRS (SNIRF) format together with physiological recordings of expired CO2 and O2. They support comparison of fNIRS signals with quantitative fMRI-derived indices of brain function in the visual cortex.",
-  "methods_description": "fNIRS data were recorded with an MR-compatible NIRx Borealis continuous-wave system (laser sources at 785 and 830 nm, avalanche photodiode detectors) at about 14.8 Hz. The probe had 15 sources and 17 detectors on an EasyCap 10-5 cap covering the occipital lobe, giving 54 long channels (21-42 mm) and 8 short channels (8 mm). Each participant was scanned in a single session that also included gradient-echo and spin-echo BOLD and arterial spin labelling acquisitions, with expired CO2/O2 monitored.",
+  "description": "This dataset contains continuous-wave fNIRS recordings acquired concurrently with calibrated fMRI inside an MRI scanner, using an occipital probe covering the visual cortex. Thirteen healthy participants performed a visual checkerboard task and a hypercapnic breath-hold challenge, with expired CO2/O2 physiological recordings. It supports comparison of fNIRS signals with quantitative fMRI-derived indices of brain function in the visual cortex.",
+  "methods_description": "fNIRS data were recorded with a NIRx Borealis MR-compatible continuous-wave system (785 and 830 nm, 14.8 Hz sampling) using 15 sources and 17 long-channel detectors on an EasyCap 10-5 cap over the occipital lobe, giving 54 long channels (21-42 mm) plus 8 short channels (8 mm). Each participant was scanned in a single session with BOLD (gradient-echo and spin-echo) and arterial spin labelling acquisitions, and respiratory gas (CO2/O2) monitoring.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -104,7 +104,9 @@
       "term": "fMRI"
     },
     {
-      "term": "visual cortex"
+      "term": "Visual Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
     },
     {
       "term": "hypercapnia"
@@ -116,7 +118,7 @@
       "term": "calibrated fMRI"
     },
     {
-      "term": "arterial spin labeling"
+      "term": "visual stimulation"
     }
   ],
   "related_identifiers": [
@@ -168,5 +170,5 @@
     ".txt",
     ".xml"
   ],
-  "source_hash": "783b8e5987acb31bb0e69d17dc1343a97ac6513c462d6ee6fd65228b42bffa5e"
+  "source_hash": "3da9166d628cdde06b03813d9eef031f1ce1d270eda6bd6a1c5ae9ccfa44da7a"
 }
