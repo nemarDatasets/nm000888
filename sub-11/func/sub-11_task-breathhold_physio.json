@@ -1,0 +1,36 @@
+{
+  "SamplingFrequency": 100.0,
+  "StartTime": -68.4683,
+  "Columns": [
+    "co2",
+    "o2"
+  ],
+  "co2": {
+    "Description": "expired CO2 (capnograph)",
+    "Units": "%CO2"
+  },
+  "o2": {
+    "Description": "expired O2",
+    "Units": "%O2"
+  },
+  "TriggerChannelInfo": {
+    "Description": "Scanner volume triggers from the LabChart TRI channel, recorded at higher rate and not stored as a column; used only to set StartTime.",
+    "SamplingFrequency": 40000.0,
+    "DetectionThreshold": 0.443,
+    "NumberOfTriggers": 133,
+    "MedianInterTriggerInterval": 5.0,
+    "IrregularIntervals": 0,
+    "FirstTriggerTimeInRecording": 68.4683
+  },
+  "SourceFiles": {
+    "CO2": "sub-11_task-breathhold_recording-CO2_physio.mat",
+    "O2": "sub-11_task-breathhold_recording-O2_physio.mat",
+    "TRI": "sub-11_task-breathhold_recording-TRI_physio.mat"
+  },
+  "GeneratedBy": [
+    {
+      "Name": "convert_physio.py",
+      "Description": "LabChart .mat channel exports -> BIDS physio"
+    }
+  ]
+}

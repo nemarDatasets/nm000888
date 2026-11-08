@@ -1,3 +1,5 @@
+1.0.2
+  - Added physiology: the release's expired CO2/O2 recordings (25 BIDS physio files of 13 subjects) under sub-*/func/, copied unchanged after a byte check against the GIN repository archive; code/modalities/ (converter and report); README section 'Physiology (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (1378 files, 1,055,049,391 bytes; 68 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot dd4a9387d6, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

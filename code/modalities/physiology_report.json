@@ -1,0 +1,746 @@
+{
+ "modality": "Physiology",
+ "date_policy": "month",
+ "line_noise_decision": null,
+ "skipped": [],
+ "summary": {
+  "n": 25,
+  "subjects": 13,
+  "sync": {
+   "same clock as the fMRI run (StartTime from the scanner volume triggers)": 25
+  },
+  "hours": 5.042,
+  "sfreqs": [
+   100.0
+  ],
+  "files": 50
+ },
+ "items": [
+  {
+   "sub": "01",
+   "ses": null,
+   "task": "breathhold",
+   "run": null,
+   "duration_s": 700.0,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -32.520725
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-01_task-breathhold_physio.tsv.gz",
+    "sub-01_task-breathhold_physio.json"
+   ],
+   "source": "sub-01/func/sub-01_task-breathhold_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 70000,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "01",
+   "ses": null,
+   "task": "visual",
+   "run": null,
+   "duration_s": 707.3,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -35.8688
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-01_task-visual_physio.tsv.gz",
+    "sub-01_task-visual_physio.json"
+   ],
+   "source": "sub-01/func/sub-01_task-visual_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 70730,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "02",
+   "ses": null,
+   "task": "breathhold",
+   "run": null,
+   "duration_s": 750.0,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -74.222125
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-02_task-breathhold_physio.tsv.gz",
+    "sub-02_task-breathhold_physio.json"
+   ],
+   "source": "sub-02/func/sub-02_task-breathhold_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 75000,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "02",
+   "ses": null,
+   "task": "visual",
+   "run": null,
+   "duration_s": 762.4,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -72.26705
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-02_task-visual_physio.tsv.gz",
+    "sub-02_task-visual_physio.json"
+   ],
+   "source": "sub-02/func/sub-02_task-visual_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 76240,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "03",
+   "ses": null,
+   "task": "breathhold",
+   "run": null,
+   "duration_s": 717.5,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -43.7732
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-03_task-breathhold_physio.tsv.gz",
+    "sub-03_task-breathhold_physio.json"
+   ],
+   "source": "sub-03/func/sub-03_task-breathhold_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 71750,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "03",
+   "ses": null,
+   "task": "visual",
+   "run": null,
+   "duration_s": 739.25,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -53.144325
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-03_task-visual_physio.tsv.gz",
+    "sub-03_task-visual_physio.json"
+   ],
+   "source": "sub-03/func/sub-03_task-visual_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 73925,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "04",
+   "ses": null,
+   "task": "breathhold",
+   "run": null,
+   "duration_s": 702.5,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -37.0889
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-04_task-breathhold_physio.tsv.gz",
+    "sub-04_task-breathhold_physio.json"
+   ],
+   "source": "sub-04/func/sub-04_task-breathhold_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 70250,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "05",
+   "ses": null,
+   "task": "breathhold",
+   "run": null,
+   "duration_s": 717.9,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -39.2172
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-05_task-breathhold_physio.tsv.gz",
+    "sub-05_task-breathhold_physio.json"
+   ],
+   "source": "sub-05/func/sub-05_task-breathhold_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 71790,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "05",
+   "ses": null,
+   "task": "visual",
+   "run": null,
+   "duration_s": 683.2,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -6.39175
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-05_task-visual_physio.tsv.gz",
+    "sub-05_task-visual_physio.json"
+   ],
+   "source": "sub-05/func/sub-05_task-visual_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 68320,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "06",
+   "ses": null,
+   "task": "breathhold",
+   "run": null,
+   "duration_s": 732.05,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -52.6878
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-06_task-breathhold_physio.tsv.gz",
+    "sub-06_task-breathhold_physio.json"
+   ],
+   "source": "sub-06/func/sub-06_task-breathhold_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 73205,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "06",
+   "ses": null,
+   "task": "visual",
+   "run": null,
+   "duration_s": 716.55,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -51.02975
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-06_task-visual_physio.tsv.gz",
+    "sub-06_task-visual_physio.json"
+   ],
+   "source": "sub-06/func/sub-06_task-visual_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 71655,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "07",
+   "ses": null,
+   "task": "breathhold",
+   "run": null,
+   "duration_s": 708.7,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -41.97785
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-07_task-breathhold_physio.tsv.gz",
+    "sub-07_task-breathhold_physio.json"
+   ],
+   "source": "sub-07/func/sub-07_task-breathhold_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 70870,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "07",
+   "ses": null,
+   "task": "visual",
+   "run": null,
+   "duration_s": 723.1,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -50.68285
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-07_task-visual_physio.tsv.gz",
+    "sub-07_task-visual_physio.json"
+   ],
+   "source": "sub-07/func/sub-07_task-visual_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 72310,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "08",
+   "ses": null,
+   "task": "breathhold",
+   "run": null,
+   "duration_s": 717.2,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -45.293575
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-08_task-breathhold_physio.tsv.gz",
+    "sub-08_task-breathhold_physio.json"
+   ],
+   "source": "sub-08/func/sub-08_task-breathhold_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 71720,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "08",
+   "ses": null,
+   "task": "visual",
+   "run": null,
+   "duration_s": 705.4,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -37.49375
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-08_task-visual_physio.tsv.gz",
+    "sub-08_task-visual_physio.json"
+   ],
+   "source": "sub-08/func/sub-08_task-visual_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 70540,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "09",
+   "ses": null,
+   "task": "breathhold",
+   "run": null,
+   "duration_s": 702.65,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -33.793075
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-09_task-breathhold_physio.tsv.gz",
+    "sub-09_task-breathhold_physio.json"
+   ],
+   "source": "sub-09/func/sub-09_task-breathhold_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 70265,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "09",
+   "ses": null,
+   "task": "visual",
+   "run": null,
+   "duration_s": 708.5,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -33.47215
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-09_task-visual_physio.tsv.gz",
+    "sub-09_task-visual_physio.json"
+   ],
+   "source": "sub-09/func/sub-09_task-visual_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 70850,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "10",
+   "ses": null,
+   "task": "breathhold",
+   "run": null,
+   "duration_s": 912.75,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -34.76795
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-10_task-breathhold_physio.tsv.gz",
+    "sub-10_task-breathhold_physio.json"
+   ],
+   "source": "sub-10/func/sub-10_task-breathhold_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 91275,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "10",
+   "ses": null,
+   "task": "visual",
+   "run": null,
+   "duration_s": 717.35,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -37.355525
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-10_task-visual_physio.tsv.gz",
+    "sub-10_task-visual_physio.json"
+   ],
+   "source": "sub-10/func/sub-10_task-visual_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 71735,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "11",
+   "ses": null,
+   "task": "breathhold",
+   "run": null,
+   "duration_s": 736.2,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -68.4683
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-11_task-breathhold_physio.tsv.gz",
+    "sub-11_task-breathhold_physio.json"
+   ],
+   "source": "sub-11/func/sub-11_task-breathhold_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 73620,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "11",
+   "ses": null,
+   "task": "visual",
+   "run": null,
+   "duration_s": 725.95,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -44.6255
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-11_task-visual_physio.tsv.gz",
+    "sub-11_task-visual_physio.json"
+   ],
+   "source": "sub-11/func/sub-11_task-visual_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 72595,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "12",
+   "ses": null,
+   "task": "breathhold",
+   "run": null,
+   "duration_s": 705.6,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -37.09545
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-12_task-breathhold_physio.tsv.gz",
+    "sub-12_task-breathhold_physio.json"
+   ],
+   "source": "sub-12/func/sub-12_task-breathhold_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 70560,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "12",
+   "ses": null,
+   "task": "visual",
+   "run": null,
+   "duration_s": 707.55,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -36.76165
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-12_task-visual_physio.tsv.gz",
+    "sub-12_task-visual_physio.json"
+   ],
+   "source": "sub-12/func/sub-12_task-visual_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 70755,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "13",
+   "ses": null,
+   "task": "breathhold",
+   "run": null,
+   "duration_s": 704.3,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -37.518575
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-13_task-breathhold_physio.tsv.gz",
+    "sub-13_task-breathhold_physio.json"
+   ],
+   "source": "sub-13/func/sub-13_task-breathhold_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 70430,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "13",
+   "ses": null,
+   "task": "visual",
+   "run": null,
+   "duration_s": 749.0,
+   "sync": {
+    "verdict": "same clock as the fMRI run (StartTime from the scanner volume triggers)",
+    "start_time_s": -76.779775
+   },
+   "recording": null,
+   "columns": [
+    "co2",
+    "o2"
+   ],
+   "note": null,
+   "files": [
+    "sub-13_task-visual_physio.tsv.gz",
+    "sub-13_task-visual_physio.json"
+   ],
+   "source": "sub-13/func/sub-13_task-visual_physio.tsv.gz",
+   "sampling_frequency": 100.0,
+   "n_samples": 74900,
+   "channel_types": {
+    "co2": "%CO2",
+    "o2": "%O2"
+   },
+   "copy_data_bytes_equal": null
+  }
+ ],
+ "archive_checked_files": 50
+}
