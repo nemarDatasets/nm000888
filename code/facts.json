@@ -37,6 +37,171 @@
       "source": "release README 'Apparatus' and sidecars (NIRSSourceOptodeCount 15, NIRSDetectorOptodeCount 25, ShortChannelCount 16, NIRSChannelCount 228)",
       "quote": "README: \"15 sources and 17 detectors on an EasyCap 10-5 cap, positioned to cover the occipital lobe bilaterally, giving 54 long channels (source-detector distances 21-42 mm) plus 8 short channels (8 mm) ... channels.tsv enumerates all 114 possible pairs (228 entries, one per pair per wavelength at 785 nm and 830 nm)\"",
       "note": "paper: \"54 long channels (with source-detector distances ranging from 21 to 42 mm) were acquired, employing in total 15 sources and 17 detectors. 8 sources were used to provide short channels (source-detector distance = 8 mm).\""
+    },
+    "device.make": {
+      "value": "NIRx",
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 39 (paper/report match 2026-11-08)",
+      "quote": "NIRx Borealis (NIRx Medical Technologies), a continuous-wave system with MR-compatible laser sources and avalanche photodiode detectors",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.model": {
+      "value": "Borealis",
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 39 (paper/report match 2026-11-08)",
+      "quote": "NIRx Borealis (NIRx Medical Technologies), a continuous-wave system with MR-compatible laser sources and avalanche photodiode detectors",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.wavelengths_nm": {
+      "value": [
+        785,
+        830
+      ],
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 39 (paper/report match 2026-11-08)",
+      "quote": "one per pair per wavelength at 785 nm and 830 nm",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.sampling_rate_hz": {
+      "value": 14.796,
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 39 (paper/report match 2026-11-08)",
+      "quote": "Sampling rate 14.796 Hz; runs last ~668 s (visual) and ~675 s (breath-hold).",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.short_separation": {
+      "value": "yes",
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 39 (paper/report match 2026-11-08)",
+      "quote": "15 sources and 17 detectors on an EasyCap 10-5 cap, positioned to cover the occipital lobe bilaterally, giving **54 long channels** (source-detector distances 21-42 mm) plus **8 short channels** (8 mm [...]",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.n_short": {
+      "value": 8,
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 39 (paper/report match 2026-11-08)",
+      "quote": "15 sources and 17 detectors on an EasyCap 10-5 cap, positioned to cover the occipital lobe bilaterally, giving **54 long channels** (source-detector distances 21-42 mm) plus **8 short channels** (8 mm [...]",
+      "note": "paper/report match verdict disagree: the deposited data show 16; the data were kept (16 ShortChannelCount rows include2wavelengths for8physicalshortpairs; paper8 is paircount,not16independentphysicalchannels. Both scopes retained;no file overwrite.)"
+    },
+    "device.short_distance_mm": {
+      "value": 8,
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 39 (paper/report match 2026-11-08)",
+      "quote": "15 sources and 17 detectors on an EasyCap 10-5 cap, positioned to cover the occipital lobe bilaterally, giving **54 long channels** (source-detector distances 21-42 mm) plus **8 short channels** (8 mm [...]",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.n_sources": {
+      "value": 15,
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 39 (paper/report match 2026-11-08)",
+      "quote": "15 sources and 17 detectors on an EasyCap 10-5 cap, positioned to cover the occipital lobe bilaterally, giving **54 long channels** (source-detector distances 21-42 mm) plus **8 short channels** (8 mm [...]",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.n_detectors": {
+      "value": 17,
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 39 (paper/report match 2026-11-08)",
+      "quote": "15 sources and 17 detectors on an EasyCap 10-5 cap, positioned to cover the occipital lobe bilaterally, giving **54 long channels** (source-detector distances 21-42 mm) plus **8 short channels** (8 mm [...]",
+      "note": "paper/report match verdict disagree: the deposited data show 25; the data were kept (files list 25 detector indices)"
+    },
+    "placement.n_channels": {
+      "value": 54,
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 39 (paper/report match 2026-11-08)",
+      "quote": "15 sources and 17 detectors on an EasyCap 10-5 cap, positioned to cover the occipital lobe bilaterally, giving **54 long channels** (source-detector distances 21-42 mm) plus **8 short channels** (8 mm [...]",
+      "note": "paper/report match verdict disagree: the deposited data show 114; the data were kept (54 long + 8 short = 62 intended pairs; files enumerate all 114 possible pairs)"
+    },
+    "placement.sd_distance_mm": {
+      "value": [
+        21,
+        42
+      ],
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 39 (paper/report match 2026-11-08)",
+      "quote": "15 sources and 17 detectors on an EasyCap 10-5 cap, positioned to cover the occipital lobe bilaterally, giving **54 long channels** (source-detector distances 21-42 mm) plus **8 short channels** (8 mm [...]",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (long channels 21-42 mm; short 8 mm)"
+    },
+    "placement.system": {
+      "value": "10-5",
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 39 (paper/report match 2026-11-08)",
+      "quote": "15 sources and 17 detectors on an EasyCap 10-5 cap, positioned to cover the occipital lobe bilaterally, giving **54 long channels** (source-detector distances 21-42 mm) plus **8 short channels** (8 mm [...]",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.holder": {
+      "value": "EasyCap 10-5 cap",
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 39 (paper/report match 2026-11-08)",
+      "quote": "15 sources and 17 detectors on an EasyCap 10-5 cap, positioned to cover the occipital lobe bilaterally, giving **54 long channels** (source-detector distances 21-42 mm) plus **8 short channels** (8 mm [...]",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.regions": {
+      "value": [
+        "occipital lobe (bilateral)"
+      ],
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 39 (paper/report match 2026-11-08)",
+      "quote": "15 sources and 17 detectors on an EasyCap 10-5 cap, positioned to cover the occipital lobe bilaterally, giving **54 long channels** (source-detector distances 21-42 mm) plus **8 short channels** (8 mm [...]",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.digitized": {
+      "value": "yes",
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 67 (paper/report match 2026-11-08)",
+      "quote": "Optode positions were digitized with a Polhemus system for **one representative participant only**.",
+      "note": "paper/report match verdict agree: the deposited data agree (one representative participant; positions co-registered to each participant's MRI head surface)"
+    },
+    "placement.digitizer": {
+      "value": "Polhemus",
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 67 (paper/report match 2026-11-08)",
+      "quote": "Optode positions were digitized with a Polhemus system for **one representative participant only**.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.n": {
+      "value": 13,
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 34 (paper/report match 2026-11-08)",
+      "quote": "13 healthy adults (11 M / 2 F; age 28.2 +/- 7.0 years, range 21-40, median 25)",
+      "note": "paper/report match verdict agree: the deposited data agree (all 13 released; the preprint analyses 10)"
+    },
+    "participants.age_mean": {
+      "value": 28.2,
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 34 (paper/report match 2026-11-08)",
+      "quote": "13 healthy adults (11 M / 2 F; age 28.2 +/- 7.0 years, range 21-40, median 25)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.age_sd": {
+      "value": 7.0,
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 34 (paper/report match 2026-11-08)",
+      "quote": "13 healthy adults (11 M / 2 F; age 28.2 +/- 7.0 years, range 21-40, median 25)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.age_range": {
+      "value": [
+        21,
+        40
+      ],
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 34 (paper/report match 2026-11-08)",
+      "quote": "13 healthy adults (11 M / 2 F; age 28.2 +/- 7.0 years, range 21-40, median 25)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.age_unit": {
+      "value": "years",
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 34 (paper/report match 2026-11-08)",
+      "quote": "13 healthy adults (11 M / 2 F; age 28.2 +/- 7.0 years",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.population": {
+      "value": "adults",
+      "confidence": "stated",
+      "source": "repository record doi:None, record > GIN README, paragraph 34 (paper/report match 2026-11-08)",
+      "quote": "13 healthy adults (11 M / 2 F; age 28.2 +/- 7.0 years, range 21-40, median 25)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     }
   },
   "confidence_classes": {

@@ -40,5 +40,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.64898/2026.08.10.743546).",
-  "DatasetVersion": "1.0.2"
+  "DatasetVersion": "1.0.2",
+  "EthicsApprovals": [
+    "was approved by the Institutional Review Board of the Department of Neurosciences, Imaging, and Clinical Sciences, University “G. D’Annunzio” of Chieti-Pescara, Italy"
+  ]
 }

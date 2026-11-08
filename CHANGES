@@ -1,3 +1,10 @@
+1.0.3
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 9f4fe4019836; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - No copy of the repository record added: the licence of the available copy (repository page (licence of the release)) does not allow redistribution; citation and short quotes only.
+  - dataset_description.json: EthicsApprovals added (only fields that were missing).
+  - README Known issues: 3 disagreement(s) between the repository record and the data recorded; the data were kept.
+  - code/facts.json: facts from the paper/report appended with their provenance.
+
 1.0.2
   - Added physiology: the release's expired CO2/O2 recordings (25 BIDS physio files of 13 subjects) under sub-*/func/, copied unchanged after a byte check against the GIN repository archive; code/modalities/ (converter and report); README section 'Physiology (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
 1.0.1
