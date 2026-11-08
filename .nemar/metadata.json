@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Occipital fNIRS during visual checkerboard and breath-hold tasks inside MRI (Rocco et al. 2026)",
+  "description": "This dataset contains continuous-wave fNIRS recordings acquired concurrently inside an MRI scanner with calibrated fMRI and respiratory gas monitoring. Occipital cortex activity was measured in 13 healthy participants during a visual checkerboard task and a hypercapnic breath-hold challenge. The data are provided in BIDS-NIRS (SNIRF) format together with physiological recordings of expired CO2 and O2. They support comparison of fNIRS signals with quantitative fMRI-derived indices of brain function in the visual cortex.",
+  "methods_description": "fNIRS data were recorded with an MR-compatible NIRx Borealis continuous-wave system (laser sources at 785 and 830 nm, avalanche photodiode detectors) at about 14.8 Hz. The probe had 15 sources and 17 detectors on an EasyCap 10-5 cap covering the occipital lobe, giving 54 long channels (21-42 mm) and 8 short channels (8 mm). Each participant was scanned in a single session that also included gradient-echo and spin-echo BOLD and arterial spin labelling acquisitions, with expired CO2/O2 monitored.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Giulia Rocco": {
       "orcid": "0000-0003-3577-7058",
@@ -91,41 +96,6 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.64898/2026.08.10.743546",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000888",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000888",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Occipital fNIRS during visual checkerboard and breath-hold tasks inside MRI (Rocco et al. 2026)",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "resource_type_specific": "fNIRS Dataset",
-  "sizes": [
-    "537 MB (27 files)"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv"
-  ],
-  "description": "This dataset contains continuous-wave fNIRS recordings acquired concurrently with calibrated fMRI inside an MRI scanner. Occipital fNIRS was recorded in 13 healthy participants during a visual checkerboard stimulation task and a hypercapnic breath-hold challenge, with respiratory gas monitoring. The data are intended for comparing fNIRS signals with quantitative fMRI-derived indices of brain function in the visual cortex, and are provided in BIDS-NIRS format (SNIRF).",
-  "methods_description": "fNIRS data were recorded with an MR-compatible NIRx Borealis continuous-wave system (785 and 830 nm lasers, avalanche photodiode detectors) at about 14.8 Hz. 15 sources and 17 detectors on an EasyCap 10-5 cap covered the occipital lobe bilaterally, giving 54 long channels (21-42 mm) plus 8 short channels (8 mm). Each participant was scanned in a single session that also included gradient-echo and spin-echo BOLD and arterial spin labelling acquisitions.",
   "keywords": [
     {
       "term": "fNIRS"
@@ -143,13 +113,60 @@
       "term": "breath-hold"
     },
     {
-      "term": "calibrated BOLD"
+      "term": "calibrated fMRI"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "arterial spin labeling"
     }
   ],
-  "source_hash": "d22e6f93010eadbd737da20d654426e6a808a6c66e79f557659c334dedf7b8a8"
+  "related_identifiers": [
+    {
+      "identifier": "10.64898/2026.08.10.743546",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000888",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000888",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fMRI Dataset",
+  "modalities": [
+    "func",
+    "nirs"
+  ],
+  "sizes": [
+    "1.50 GB (1113 files)"
+  ],
+  "formats": [
+    ".bidsignore",
+    ".csv",
+    ".gii",
+    ".gitignore",
+    ".gz",
+    ".html",
+    ".json",
+    ".log",
+    ".mat",
+    ".md",
+    ".nii",
+    ".png",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".sqlite",
+    ".svg",
+    ".toml",
+    ".tsv",
+    ".txt",
+    ".xml"
+  ],
+  "source_hash": "783b8e5987acb31bb0e69d17dc1343a97ac6513c462d6ee6fd65228b42bffa5e"
 }
