@@ -1,0 +1,2 @@
+montage_id	tier	heuristic	method	n_recordings	hours	n_sources	n_detectors	n_channels	n_pairs	n_short_channels	sd_median_mm	fit_rms_mm	channels_table	representative_recording	state
+m876515df5bdebd34	T2	no	SNIRF landmarks nasion/LPA/RPA define the head frame; head -> fsaverage MRI by mne.coreg.Coregistration(fiducials="auto").fit_fiducials (rigid, nasion weight 10, LPA/RPA 1, no scaling)	26	4.8562	15	25	228	114	16	40.33	n/a	montages/m876515df5bdebd34_channels.tsv	sub-05/nirs/sub-05_task-visual_nirs.snirf	ok
