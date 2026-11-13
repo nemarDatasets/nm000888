@@ -406,7 +406,7 @@
  },
  "recheck": {
   "round": "2026-11-08 21:33 bounded stale round",
-  "inspection": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/atlas/enrich/facts/stale_round/nm000888/inspection.json",
+  "inspection": "inspection record of this recheck (internal file, not part of this dataset)",
   "root_actual": {
    "subjects": 13,
    "participant_rows": 13,
@@ -560,15 +560,15 @@
   "warning": "No modality header/device value is silently corrected from a paper; manufacturer defaults may be wrong, disagreements are documentary."
  },
  "_paperenrich": {
-  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "written_by": "enrichment pipeline (paper/report match)",
   "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
   "withheld_paths": [],
   "copy_licence": "repository page (licence of the release)",
   "quotes": "short (copy licence does not allow redistribution)",
   "NIRSPlacementScheme_rule": {
    "class": "descriptive",
-   "why": "custom/relative placement: short description from the facts-lane placement facts"
+   "why": "custom/relative placement: short description from the placement facts"
   },
-  "cap_rule": "stated by the paper (facts-lane placement.holder)"
+  "cap_rule": "stated by the paper (placement.holder)"
  }
 }

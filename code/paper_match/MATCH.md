@@ -2,7 +2,7 @@
 
 - Repository record: https://gin.g-node.org/giuliarocco/DOMRIBrain/raw/master/README.md
 - Association: no-paper (data statement: GIN repository README of the DOMRIBrain dataset (the bioRxiv preprint doi 10.64898/2026.08.10.743546 was not fetched) / deposit ReferencesAndLin [...]; N: 13 healthy adults released; preprint analyses 10 / deposit Current exact main: 13 subjects; nirs26, physio25; task: visual checkerboard and breath-hold runs inside the MRI / deposit Current tasks {"breathhold": 13, "visual": 13}; device: NIRx Borealis, 15 sources, 17 detectors, 54 long + 8 short channels, 14.796 Hz, 785/830 nm / deposit Current NIRS metadata: {"Manufacturer": {"NIRx Medi [...]; authors: Rocco G, ..., Chiarelli AM / deposit same authors).
-- Match made by the facts lane against commit 9f4fe401983635eb2c5493f7bd759d8f40105051; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 9f4fe4019836 of this dataset.
 - Licence of the copy used: repository page (licence of the release) (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
