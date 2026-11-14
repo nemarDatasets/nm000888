@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Occipital fNIRS during visual checkerboard and breath-hold tasks inside MRI (Rocco et al. 2026)",
-  "description": "This dataset contains continuous-wave fNIRS recordings acquired concurrently with calibrated fMRI inside an MRI scanner, using an occipital probe covering the visual cortex. Thirteen healthy participants performed a visual checkerboard task and a hypercapnic breath-hold challenge, with expired CO2/O2 physiological recordings. It supports comparison of fNIRS signals with quantitative fMRI-derived indices of brain function in the visual cortex.",
-  "methods_description": "fNIRS data were recorded with a NIRx Borealis MR-compatible continuous-wave system (785 and 830 nm, 14.8 Hz sampling) using 15 sources and 17 long-channel detectors on an EasyCap 10-5 cap over the occipital lobe, giving 54 long channels (21-42 mm) plus 8 short channels (8 mm). Each participant was scanned in a single session with BOLD (gradient-echo and spin-echo) and arterial spin labelling acquisitions, and respiratory gas (CO2/O2) monitoring.",
+  "title": "fNIRS, fMRI and respiratory gases during checkerboard and breath-hold tasks in healthy adults (Rocco et al. 2026)",
+  "description": "This dataset contains continuous-wave fNIRS recorded concurrently with calibrated fMRI (BOLD and arterial spin labelling) and respiratory gas monitoring (expired CO2 and O2) in healthy adults. Participants performed a visual checkerboard stimulation task and a hypercapnic breath-hold challenge over the occipital cortex. The data support comparison of fNIRS signals with quantitative fMRI-derived indices of brain function in the visual cortex. This copy contains the fNIRS recordings in SNIRF format and the physiological recordings, for 13 participants.",
+  "methods_description": "fNIRS was acquired with an MR-compatible NIRx Borealis continuous-wave system (785 and 830 nm, about 14.8 Hz). Fifteen sources and 17 detectors on an EasyCap 10-5 cap covered the occipital lobe bilaterally, giving 54 long channels (21-42 mm) plus short-separation channels. Each participant was scanned in a single session with simultaneous gradient-echo and spin-echo BOLD and pCASL imaging during visual stimulation and breath-hold tasks.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -104,21 +104,23 @@
       "term": "fMRI"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "Visual Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
     },
     {
-      "term": "hypercapnia"
-    },
-    {
       "term": "breath-hold"
     },
     {
-      "term": "calibrated fMRI"
+      "term": "hypercapnia"
     },
     {
-      "term": "visual stimulation"
+      "term": "calibrated fMRI"
     }
   ],
   "related_identifiers": [
@@ -170,5 +172,5 @@
     ".txt",
     ".xml"
   ],
-  "source_hash": "3da9166d628cdde06b03813d9eef031f1ce1d270eda6bd6a1c5ae9ccfa44da7a"
+  "source_hash": "0ca2c5e0b2ef40528fb48cc01657594684a102dcd2c5c7ddf80089f7fc7e182f"
 }
