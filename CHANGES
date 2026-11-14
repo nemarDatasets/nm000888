@@ -1,3 +1,8 @@
+1.0.6
+  - Name changed to "fNIRS, fMRI and respiratory gases during checkerboard and breath-hold tasks in healthy adults (Rocco et al. 2026)" (was "Occipital fNIRS during visual checkerboard and breath-hold tasks inside MRI (Rocco et al. 2026)")
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Citation line with the publication year added to README (for the EEGDash year field)
+
 1.0.5
   - Paper-match notes: internal tool names and local paths removed; no fact, value or verdict changed.
 

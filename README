@@ -2,6 +2,8 @@
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
+Associated preprint: Rocco et al. (2026). A comparison of continuous-wave fNIRS with quantitative fMRI-derived indices of brain function in the visual cortex. https://doi.org/10.64898/2026.08.10.743546
+
 ## Original description (repository metadata, shortened)
 
 # DOMRIBrain Calibrated fMRI with concurrent fNIRS and respiratory gas monitoring during visual stimulation and a hypercapnic breath-hold challenge. Each participant was scanned in a single session in which BOLD (gradient-echo and spin-echo) and arterial spin labelling images were acquired [...]
