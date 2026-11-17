@@ -40,7 +40,6 @@ Associated preprint: Rocco et al. (2026). A comparison of continuous-wave fNIRS 
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 26 of 26 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: events.tsv from the release's subject-level BIDS events files sub-XX/sub-XX_task-<task>_events.tsv (shared by func/, perf/ and nirs/ under the BIDS inheritance principle, release README 'Task details'); columns onset, duration, trial_type copied as released. The SNIRF stim groups of the release (two identical groups stim01 and stim1, both named '1', 10 events each) are kept in the SNIRF files as released; their onsets agree with events.tsv within one fNIRS sample (largest difference 0.061 s at 14.796 Hz over the 26 runs).
 
 ## Data provenance
