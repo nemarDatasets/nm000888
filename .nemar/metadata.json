@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, fMRI and respiratory gases during checkerboard and breath-hold tasks in healthy adults (Rocco et al. 2026)",
-  "description": "This dataset contains calibrated fMRI recorded concurrently with continuous-wave fNIRS and respiratory gas monitoring (expired CO2/O2) in healthy adults. Participants performed a visual checkerboard stimulation task and a hypercapnic breath-hold challenge in a single scanning session. BOLD (gradient-echo and spin-echo) and arterial spin labelling images were acquired. The NEMAR copy contains the fNIRS recordings converted to BIDS-NIRS (SNIRF) plus the physiological recordings, from 13 subjects, and supports comparison of fNIRS with quantitative fMRI-derived indices of visual cortex function.",
-  "methods_description": "fNIRS was recorded with an MR-compatible NIRx Borealis continuous-wave system (785 and 830 nm lasers, avalanche photodiode detectors, 14.8 Hz sampling). 15 sources and 17 detectors covered the occipital lobe on an EasyCap, giving 54 long channels (21-42 mm) and 8 short channels (8 mm). fNIRS was acquired simultaneously with BOLD and pCASL MRI and expired CO2/O2 monitoring during visual stimulation and breath-hold tasks.",
+  "description": "This dataset contains calibrated fMRI acquired with concurrent continuous-wave fNIRS and respiratory gas monitoring (expired CO2/O2) in healthy adults. Participants performed a visual checkerboard stimulation task and a hypercapnic breath-hold challenge in a single scanning session. It supports comparison of fNIRS signals with quantitative fMRI-derived indices of brain function in the visual cortex. The BIDS-NIRS (SNIRF) copy covers 13 subjects and 26 recordings.",
+  "methods_description": "fNIRS was recorded with an MR-compatible NIRx Borealis continuous-wave system (785 and 830 nm, about 14.8 Hz) using 15 sources and 17 detectors on an EasyCap covering the occipital lobe. The montage gave 54 long channels (21-42 mm) plus 8 short channels (8 mm). Each session also included gradient-echo and spin-echo BOLD and arterial spin labelling MRI, with expired CO2/O2 recorded during visual and breath-hold tasks.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -104,19 +104,26 @@
       "term": "fMRI"
     },
     {
-      "term": "calibrated fMRI"
+      "term": "Magnetic Resonance Imaging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
     },
     {
-      "term": "hypercapnia"
-    },
-    {
-      "term": "breath-hold"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "visual cortex"
     },
     {
-      "term": "arterial spin labelling"
+      "term": "breath-hold"
+    },
+    {
+      "term": "hypercapnia"
+    },
+    {
+      "term": "calibrated fMRI"
     }
   ],
   "related_identifiers": [
@@ -168,5 +175,5 @@
     ".txt",
     ".xml"
   ],
-  "source_hash": "a4467938a5e867c44effdb91cb5b2b89f320ac788982803b68c0bc3fc2fbf494"
+  "source_hash": "f9f659b21876a76252360fe426d0ce776ad53beccd11a9e5e894f721531bc828"
 }
