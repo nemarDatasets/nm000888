@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS, fMRI and respiratory gases during checkerboard and breath-hold tasks in healthy adults (Rocco et al. 2026)",
-  "description": "This dataset contains continuous-wave fNIRS recorded concurrently with calibrated fMRI (BOLD gradient-echo and spin-echo, arterial spin labelling) and respiratory gas monitoring (expired CO2/O2) in healthy adults. Participants performed a visual checkerboard stimulation task and a hypercapnic breath-hold challenge. The data support comparison of fNIRS with quantitative fMRI-derived indices of brain function in the visual cortex. This copy converts the fNIRS recordings to BIDS-NIRS (SNIRF) and adds the physiological recordings.",
-  "methods_description": "fNIRS was recorded with a NIRx Borealis MR-compatible continuous-wave system (785 and 830 nm, about 14.8 Hz) using 15 sources and 17 detectors on an occipital cap. The layout gave 54 long channels (21-42 mm) plus 8 short channels (8 mm). Each participant was scanned in a single session with simultaneous fMRI and expired CO2/O2 monitoring during visual and breath-hold tasks.",
+  "title": "DOMRIBrain: calibrated fMRI with concurrent fNIRS and respiratory gas monitoring during visual stimulation",
+  "description": "DOMRIBrain provides calibrated fMRI acquired with concurrent continuous-wave fNIRS and respiratory gas monitoring (expired CO2/O2) during visual stimulation and a hypercapnic breath-hold challenge in healthy adults. Each participant was scanned in a single session with gradient-echo and spin-echo BOLD and arterial spin labelling. This BIDS-NIRS copy contains the SNIRF fNIRS recordings from 13 participants (26 runs) over occipital cortex, plus physiological recordings, supporting comparison of fNIRS with quantitative fMRI-derived indices of brain function.",
+  "methods_description": "fNIRS was recorded with an MR-compatible NIRx Borealis continuous-wave system (785 and 830 nm lasers, avalanche photodiode detectors) at about 14.8 Hz, using 15 sources and 17 detectors on an EasyCap 10-5 cap over the occipital lobe. This gave 54 long channels (21-42 mm) and 8 short channels (8 mm). Tasks were visual stimulation and breath-hold, acquired during a single MRI session with BOLD and pCASL imaging.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -104,30 +104,19 @@
       "term": "fMRI"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "calibrated fMRI"
     },
     {
-      "term": "Magnetic Resonance Imaging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
+      "term": "visual cortex"
     },
     {
-      "term": "Visual Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
-    },
-    {
-      "term": "Hypercapnia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006935"
+      "term": "hypercapnia"
     },
     {
       "term": "breath-hold"
     },
     {
-      "term": "respiratory gas monitoring"
+      "term": "arterial spin labelling"
     }
   ],
   "related_identifiers": [
@@ -177,7 +166,8 @@
     ".toml",
     ".tsv",
     ".txt",
-    ".xml"
+    ".xml",
+    ".yml"
   ],
-  "source_hash": "6cb588e8d9067aa000d71b09a479d9b2dd2d71857ac8302499e3d9bafaf75717"
+  "source_hash": "7045194a4f5314ffc83e3addd417e879577872b03f86785fe3e72fdd05b700e9"
 }
