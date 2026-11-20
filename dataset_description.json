@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS, fMRI and respiratory gases during checkerboard and breath-hold tasks in healthy adults (Rocco et al. 2026)",
+  "Name": "DOMRIBrain: calibrated fMRI with concurrent fNIRS and respiratory gas monitoring during visual stimulation",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
