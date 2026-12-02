@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DOMRIBrain: calibrated fMRI with concurrent fNIRS and respiratory gas monitoring during visual stimulation",
-  "description": "DOMRIBrain provides calibrated fMRI acquired with concurrent continuous-wave fNIRS and respiratory gas monitoring (expired CO2/O2) during visual stimulation and a hypercapnic breath-hold challenge in healthy adults. Each participant was scanned in a single session with gradient-echo and spin-echo BOLD and arterial spin labelling. This BIDS-NIRS copy contains the SNIRF fNIRS recordings from 13 participants (26 runs) over occipital cortex, plus physiological recordings, supporting comparison of fNIRS with quantitative fMRI-derived indices of brain function.",
-  "methods_description": "fNIRS was recorded with an MR-compatible NIRx Borealis continuous-wave system (785 and 830 nm lasers, avalanche photodiode detectors) at about 14.8 Hz, using 15 sources and 17 detectors on an EasyCap 10-5 cap over the occipital lobe. This gave 54 long channels (21-42 mm) and 8 short channels (8 mm). Tasks were visual stimulation and breath-hold, acquired during a single MRI session with BOLD and pCASL imaging.",
+  "description": "DOMRIBrain is a multimodal dataset of calibrated fMRI acquired with concurrent continuous-wave fNIRS and respiratory gas monitoring (expired CO2/O2) in 13 healthy participants. Recordings were made during visual stimulation and a hypercapnic breath-hold challenge. The data support comparison of fNIRS signals with quantitative fMRI-derived indices of brain function in the visual cortex. This copy contains the fNIRS recordings converted to BIDS-NIRS (SNIRF) together with the physiological recordings.",
+  "methods_description": "Each participant was scanned in a single session with BOLD (gradient-echo and spin-echo) and arterial spin labelling MRI. A NIRx Borealis MR-compatible continuous-wave fNIRS system (785 and 830 nm, about 14.8 Hz) was used, with sources and detectors on an EasyCap covering the occipital lobe and including short-separation channels. Expired CO2 and O2 were recorded concurrently during visual stimulation and breath-hold tasks.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -101,9 +101,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "fMRI"
-    },
-    {
       "term": "calibrated fMRI"
     },
     {
@@ -116,7 +113,12 @@
       "term": "breath-hold"
     },
     {
-      "term": "arterial spin labelling"
+      "term": "arterial spin labeling"
+    },
+    {
+      "term": "Magnetic Resonance Imaging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
     }
   ],
   "related_identifiers": [
@@ -169,5 +171,5 @@
     ".xml",
     ".yml"
   ],
-  "source_hash": "7045194a4f5314ffc83e3addd417e879577872b03f86785fe3e72fdd05b700e9"
+  "source_hash": "a486c6e95bf119723514047024a90612b7038fb6b7d10a556eb0a48468de939d"
 }
