@@ -8,6 +8,11 @@ Associated preprint: Rocco et al. (2026). A comparison of continuous-wave fNIRS 
 
 # DOMRIBrain Calibrated fMRI with concurrent fNIRS and respiratory gas monitoring during visual stimulation and a hypercapnic breath-hold challenge. Each participant was scanned in a single session in which BOLD (gradient-echo and spin-echo) and arterial spin labelling images were acquired [...]
 
+
+## Citation and contact
+
+Giulia Rocco, Davide Di Censo, Lucie Chalet, Elizabeth Fear, Sara Pomante, Francesca Graziano, Manuela Carriero, Mauro Gianni Perrucci, David Perpetuini, Richard G. Wise, Antonio M. Chiarelli. "DOMRIBrain: calibrated fMRI with concurrent fNIRS and respiratory gas monitoring during visual stimulation". https://gin.g-node.org/giuliarocco/DOMRIBrain. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: other (:gin:giuliarocco/domribrain)
@@ -15,6 +20,17 @@ Associated preprint: Rocco et al. (2026). A comparison of continuous-wave fNIRS 
 - Creators (repository metadata): Giulia Rocco; Davide Di Censo; Lucie Chalet; Elizabeth Fear; Sara Pomante; Francesca Graziano; Manuela Carriero; Mauro Gianni Perrucci; David Perpetuini; Richard G. Wise; Antonio M. Chiarelli
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - Associated paper: doi:10.64898/2026.08.10.743546 (A comparison of continuous-wave fNIRS with quantitative fMRI-derived indices of brain function in the visual cortex) [dataset config (reviewed)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: was approved by the Institutional Review Board of the Department of Neurosciences, Imaging, and Clinical Sciences, University “G. D’Annunzio” of Chieti-Pescara, Italy.
+
+
+## At a glance
+
+- 13 participant(s); 52 SNIRF recording(s); task(s): breathhold, visual; device (sidecar): NIRx Medizintechnik GmbH Borealis; sampling 14.7964 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
