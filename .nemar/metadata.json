@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DOMRIBrain: calibrated fMRI with concurrent fNIRS and respiratory gas monitoring during visual stimulation",
-  "description": "DOMRIBrain is a multimodal dataset of calibrated fMRI acquired with concurrent continuous-wave fNIRS and respiratory gas monitoring in healthy adults. Participants performed visual stimulation and a hypercapnic breath-hold challenge. The data include BOLD, arterial spin labelling and physiological (expired CO2/O2) recordings. This NEMAR copy provides the fNIRS recordings converted to BIDS-NIRS (SNIRF) along with the physiology recordings.",
-  "methods_description": "Thirteen participants were each scanned in a single session. fNIRS was recorded with an MR-compatible NIRx Borealis continuous-wave system (785 and 830 nm, about 14.8 Hz sampling, 228 channels including short-separation channels) during visual and breath-hold tasks. BOLD (gradient-echo and spin-echo) and arterial spin labelling images were acquired concurrently, with expired CO2/O2 monitoring.",
+  "description": "DOMRIBrain provides calibrated fMRI acquired with concurrent continuous-wave fNIRS and respiratory gas (CO2/O2) monitoring in healthy adults during visual stimulation and a hypercapnic breath-hold challenge. This NEMAR copy contains SNIRF recordings from 13 participants (26 runs), events, physiology recordings and a template-space optode derivative, converted to BIDS-NIRS. The data support comparison of fNIRS signals with quantitative fMRI-derived indices of brain function in the visual cortex.",
+  "methods_description": "Each participant was scanned in a single session with gradient-echo and spin-echo BOLD and arterial spin labelling MRI. Concurrent fNIRS was recorded with an MR-compatible NIRx Borealis continuous-wave system (785 and 830 nm, about 14.8 Hz) during visual stimulation and a breath-hold task. Expired CO2 and O2 were also recorded.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -104,7 +104,7 @@
       "term": "fMRI"
     },
     {
-      "term": "Arterial Spin Labeling"
+      "term": "calibrated fMRI"
     },
     {
       "term": "visual cortex"
@@ -116,14 +116,14 @@
       "term": "breath-hold"
     },
     {
-      "term": "calibrated fMRI"
+      "term": "arterial spin labeling"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.64898/2026.08.10.743546",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000888",
@@ -143,7 +143,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.50 GB (1113 files)"
+    "537 MB (27 files)"
   ],
   "formats": [
     ".gz",
@@ -156,5 +156,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8036de625eebe8842e16d8b4b6ecabb31d41c1b05c0451765139f943192a9622"
+  "source_hash": "5b69d632e075d5b9e16a96fc0f68af3d767b91009bc914e3bfcc90097b4a1239"
 }
