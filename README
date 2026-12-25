@@ -34,7 +34,7 @@ The source repository README states that the study "was approved by the Institut
 
 ## Scope of this release
 
-fNIRS recordings (SNIRF), the matching physiology (CO2/O2) recordings, events, and an fsaverage template-space optode derivative (derivatives/fnirs-montage). No MRI volumes, MRI-derived surfaces or MRI QA assets are in the current files. Earlier commits of this repository still hold the former sourcedata/ copy of the public CC0 release, including such derived assets.
+fNIRS recordings (SNIRF), the matching physiology (CO2/O2) recordings, events, and an fsaverage template-space optode derivative (derivatives/fnirs-montage). No MRI volumes, MRI-derived surfaces or MRI QA assets are in the current files. Earlier commits of this repository still hold the former sourcedata/ copy of the public CC0 release, including such derived assets; the source README states that the CAT12 surfaces and volumes were computed from defaced T1w images.
 
 
 ## At a glance
