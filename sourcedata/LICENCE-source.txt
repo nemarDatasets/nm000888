@@ -1,4 +1,0 @@
-Licence of the original release (:gin:giuliarocco/domribrain) as stated by the source: CC0-1.0
-Licence URL: https://creativecommons.org/publicdomain/zero/1.0/
-Licence statement source: BIDS dataset_description License
-Redistribution (census reading of the licence): open
