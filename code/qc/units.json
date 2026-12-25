@@ -1,7 +1,7 @@
 {
  "id": "gin_giuliarocco_domribrain",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/gin_giuliarocco_domribrain/bids",
+ "tree": "/path/to/work/fnirs-bids-20261104/work/gin_giuliarocco_domribrain/bids",
  "n_recordings": 26,
  "n_read": 26,
  "read_errors": [],

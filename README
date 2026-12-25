@@ -1,6 +1,5 @@
 # DOMRIBrain: calibrated fMRI with concurrent fNIRS and respiratory gas monitoring during visual stimulation
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
@@ -19,20 +18,28 @@ Giulia Rocco, Davide Di Censo, Lucie Chalet, Elizabeth Fear, Sara Pomante, Franc
 
 - Repository: other (:gin:giuliarocco/domribrain)
 - URL: https://gin.g-node.org/giuliarocco/DOMRIBrain
+- Version used: repository master (commit c2d0a5bba639fbd6256981ed3a78c90f9da3e8e8 on 2026-12-25); no dataset DOI is stated by the source
 - Creators (repository metadata): Giulia Rocco; Davide Di Censo; Lucie Chalet; Elizabeth Fear; Sara Pomante; Francesca Graziano; Manuela Carriero; Mauro Gianni Perrucci; David Perpetuini; Richard G. Wise; Antonio M. Chiarelli
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - Associated paper: doi:10.64898/2026.08.10.743546 (A comparison of continuous-wave fNIRS with quantitative fMRI-derived indices of brain function in the visual cortex) [dataset config (reviewed)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence
 
-- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: was approved by the Institutional Review Board of the Department of Neurosciences, Imaging, and Clinical Sciences, University “G. D’Annunzio” of Chieti-Pescara, Italy.
+CC0-1.0, as stated by the source repository (LICENSE file).
+
+## Ethics
+
+The source repository README states that the study "was approved by the Institutional Review Board of the Department of Neurosciences, Imaging, and Clinical Sciences, University “G. D’Annunzio” of Chieti-Pescara, Italy" and that "All participants gave written informed consent."
+
+## Scope of this release
+
+fNIRS recordings (SNIRF), the matching physiology (CO2/O2) recordings, events, and an fsaverage template-space optode derivative (derivatives/fnirs-montage). No MRI volumes, MRI-derived surfaces or MRI QA assets are in the current files. Earlier commits of this repository still hold the former sourcedata/ copy of the public CC0 release, including such derived assets.
 
 
 ## At a glance
 
-- 13 participant(s); 52 SNIRF recording(s); task(s): breathhold, visual; device (sidecar): NIRx Medizintechnik GmbH Borealis; sampling 14.7964 Hz (conversion is signal-identical; details in Conversion below).
+- 13 participant(s); 52 SNIRF recording(s); task(s): breathhold, visual; device (sidecar): NIRx Medizintechnik GmbH Borealis; sampling 14.7964 Hz (signals unchanged; see Conversion).
 
 ## Contents of this copy
 
@@ -101,10 +108,10 @@ Acquisition facts that the recording files do not state, with where each value c
 - They are plain files of the GIN repository; every copied file equals its member of the repository archive master.zip (CRC-32 and size, 50 files checked).
 - They stay in func/ as released: their StartTime is relative to the first scanner volume trigger of the fMRI run (sidecar TriggerChannelInfo), not to the fNIRS recording. The fMRI files themselves are not part of this copy, and the offset between the fMRI and fNIRS starts is not stated in the release.
 
-## Source data, code and quality checks (version 1.0.1)
+## Code and quality checks
 
-- sourcedata/other_gin_giuliarocco_domribrain/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- The original source files are not part of this NEMAR copy; get them from the source repository (section 'Source'). This copy has no sourcedata/ folder.
+- code/: the conversion code and inputs used for this copy (run.sh needs a fresh download of the source release), review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.64898/2026.08.10.743546

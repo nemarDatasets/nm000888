@@ -1,3 +1,8 @@
+1.0.12	2026-12-25
+  - README: states the release scope (no MRI volumes, surfaces or QA assets in the current files), licence and ethics; removed text describing the former sourcedata/ folder.
+  - SourceDatasets pins the source repository commit; local file paths and e-mail addresses removed from code/.
+  - No recording or event file changed.
+
 1.0.11 2026-12-02
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Enrichment: README citation section.

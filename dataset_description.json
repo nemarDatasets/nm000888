@@ -36,13 +36,13 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://gin.g-node.org/giuliarocco/DOMRIBrain"
+      "URL": "https://gin.g-node.org/giuliarocco/DOMRIBrain",
+      "Version": "c2d0a5bba639fbd6256981ed3a78c90f9da3e8e8"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.64898/2026.08.10.743546).",
-  "DatasetVersion": "1.0.2",
   "EthicsApprovals": [
     "was approved by the Institutional Review Board of the Department of Neurosciences, Imaging, and Clinical Sciences, University “G. D’Annunzio” of Chieti-Pescara, Italy"
   ],
-  "Version": "1.0.11"
+  "Version": "1.0.12"
 }

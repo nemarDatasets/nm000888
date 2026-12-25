@@ -1,7 +1,7 @@
 {
  "cid": ":gin:giuliarocco/domribrain",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/gin_giuliarocco_domribrain",
+ "target_dir": "/path/to/work/fnirs500-20261103/data/gin_giuliarocco_domribrain",
  "time": "2026-11-05T20:39:46Z",
  "recordings": [
   {

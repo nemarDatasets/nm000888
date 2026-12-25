@@ -1,9 +1,9 @@
 # Review packet: gin_giuliarocco_domribrain
 
 - cid: :gin:giuliarocco/domribrain | family: other | census format: json:415,svg:286,:274,nii:244,nii.gz:218,tsv:158,gii:130,csv:104 | device: unknown | licence: unknown | census hours 3.73 | census participants 10
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/gin_giuliarocco_domribrain/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/dd4a9387d6/scripts/fnirs_bids (commit dd4a9387d6)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/dd4a9387d6/scripts/fnirs_bids/configs/gin_giuliarocco_domribrain.json
+- BIDS tree: /path/to/work/fnirs-bids-20261104/work/gin_giuliarocco_domribrain/bids
+- converter snapshot: /path/to/work/fnirs-bids-20261104/code/dd4a9387d6/scripts/fnirs_bids (commit dd4a9387d6)
+- dataset config: /path/to/work/fnirs-bids-20261104/code/dd4a9387d6/scripts/fnirs_bids/configs/gin_giuliarocco_domribrain.json
 
 ## Gate report
 ```json
