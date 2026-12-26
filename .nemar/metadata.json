@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DOMRIBrain: calibrated fMRI with concurrent fNIRS and respiratory gas monitoring during visual stimulation",
-  "description": "DOMRIBrain is a multimodal dataset combining calibrated fMRI with concurrent continuous-wave fNIRS and respiratory gas (CO2/O2) monitoring in healthy adults. Recordings were acquired during visual stimulation and a hypercapnic breath-hold challenge. This BIDS-NIRS copy provides SNIRF recordings, events, physiology recordings, and a template-space optode derivative for 13 participants.",
-  "methods_description": "Each participant was scanned in a single session with BOLD (gradient-echo and spin-echo) and arterial spin labelling MRI. fNIRS was recorded with an MR-compatible NIRx Borealis continuous-wave system (785 and 830 nm, about 14.8 Hz) alongside expired CO2/O2 monitoring, during visual stimulation and breath-hold tasks.",
+  "description": "This dataset provides raw continuous-wave fNIRS and respiratory gas (expired CO2 and O2) recordings from 13 participants, acquired alongside calibrated fMRI in the full DOMRIBrain study. Participants performed a breath-hold task and a reversing checkerboard visual stimulation task. The BIDS release excludes MRI images and includes event tables and a template-based optode montage derivative.",
+  "methods_description": "fNIRS data were recorded with a NIRx Borealis system at 14.7964 Hz using 785 and 830 nm wavelengths, with long and short-separation channels. Expired CO2 and O2 were sampled at 100 Hz. The breath-hold task consisted of ten 60 s cycles with 20 s breath holds after a 60 s baseline. The visual task consisted of ten 31.8 s blocks of a 2 Hz reversing checkerboard alternating with fixation after a 30 s baseline.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -101,31 +101,29 @@
       "term": "fNIRS"
     },
     {
-      "term": "fMRI"
-    },
-    {
       "term": "Magnetic Resonance Imaging",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
     },
     {
       "term": "visual cortex"
     },
     {
-      "term": "hypercapnia"
-    },
-    {
       "term": "breath-hold"
     },
     {
-      "term": "calibrated fMRI"
+      "term": "respiratory gas monitoring"
+    },
+    {
+      "term": "visual stimulation"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.64898/2026.08.10.743546",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000888",
@@ -149,6 +147,7 @@
   ],
   "formats": [
     ".gz",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -158,5 +157,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e8cd9dc9242738fcdf72e7b019e8e3435ef0b4984a6110613e575b57b4c05a58"
+  "source_hash": "ea1b881631a713d894ea24ff637fa820a26c09c93cbaac96d25ebadcef29a16d"
 }
