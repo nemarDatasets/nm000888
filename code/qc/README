@@ -8,11 +8,11 @@
 - Events: 260 events in 26 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
 - Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
 
-## Channels (channels.json, recordings.tsv, PNG)
+## Channels (channels.json, recordings.tsv)
 
 - Channels per recording: {"228": 26}; subjects 13; recordings per subject {"2": 13}.
 - Sources used {"15": 26}, detectors used {"25": 26}, S-D pairs {"114": 26}, wavelengths {"785,830": 26}.
-- Channel types: {"raw": 5928}; short channels (pairs per recording): {"16": 26} ({"channels.tsv short_channel": 26}).
+- Channel types: {"raw": 5928}; short channels (wavelength rows per recording): {"16": 26} ({"channels.tsv short_channel": 26}).
 - Layout: CONSISTENT (1 layouts, main layout in 1.0 of recordings).
 - Signal: {"n_channels_total": 5928, "pct_channels_flat_gt50": 0.0, "pct_channels_nan_gt50": 0.0, "pct_channels_saturated_gt5": 0.0, "sci_median_of_recordings": 0.714646, "cardiac_frac_median_of_recordings": 0.182028}.
 - Outliers: 0 recordings, 0 subjects (robust z beyond 3.5 on SCI, cardiac power or signal SD; >20% flat/NaN/saturated channels).

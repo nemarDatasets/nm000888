@@ -1,1 +1,10 @@
 derivatives/neuralreport/** annex.largefiles=nothing
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+*.md annex.largefiles=nothing
+README* annex.largefiles=nothing
+LICENSE annex.largefiles=nothing
+CHANGES annex.largefiles=nothing
+*.py annex.largefiles=nothing
+*.sh annex.largefiles=nothing
+*.snirf annex.largefiles=anything

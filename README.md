@@ -1,0 +1,34 @@
+# DOMRIBrain: calibrated fMRI with concurrent fNIRS and respiratory gas monitoring during visual stimulation
+
+This subset of DOMRIBrain contains raw continuous-wave fNIRS and respiratory gas recordings from 13 participants. The title refers to the full GIN study. This release excludes MRI images, cortical surfaces and MRI quality reports.
+
+## Source
+
+Giulia Rocco and colleagues, [DOMRIBrain](https://gin.g-node.org/giuliarocco/DOMRIBrain), GIN commit `c2d0a5bba639fbd6256981ed3a78c90f9da3e8e8`. The source dataset_description.json dedicates the data to the public domain under CC0. The CC0-1.0 text is in LICENSE.
+
+Please cite the GIN dataset and the [associated preprint](https://doi.org/10.64898/2026.08.10.743546). The DOI identifies the paper. The repository commit identifies the dataset.
+
+## Scope and timing
+
+The 51 recordings comprise all 26 SNIRF runs (4.8563 hours) and all 25 respiratory gas traces (5.0425 hours). The two modalities overlap in time. Each participant completed both tasks in 1 session. The GIN release lacks one visual gas trace. The authors excluded three participants from their fNIRS analysis for signal quality, but all 13 are included here.
+
+- `task-breathhold` came first. After a 60 s baseline, participants held their breath after exhaling for 20 s in each of ten 60 s cycles.
+- `task-visual` followed. After a 30 s baseline, ten 31.8 s blocks of a 2 Hz reversing checkerboard alternated with fixation.
+- The 26 events.tsv files contain 260 blocks from the shared GIN task tables. Code 1 marks the block for the corresponding task. Use these tables to count events once because the SNIRF files contain duplicate stimulus groups.
+- Each compressed physiology table in `func/` contains two numeric columns, expired CO2 and O2 in percent, sampled at 100 Hz. StartTime is relative to the first MRI volume trigger. It does not establish the offset to the optical recording.
+
+## Optical measurements
+
+The NIRx Borealis recorded light intensity at 14.7964 Hz. The conversion preserves the samples and sampling rate. Each run has 228 channels in volts, with 785 and 830 nm measurements for each of 114 source–detector pairs. The files list 15 sources and 25 detector indices, including eight short-separation detectors in addition to the 17 described for the long channels. The intended montage uses 54 long and 8 short pairs. The latter account for 16 wavelength rows. The other 52 pairs exceed 45 mm separation.
+
+The fsaverage derivative in `derivatives/fnirs-montage/` places optodes on a template using probe landmarks. It contains coordinate tables and metadata. The fNIRS quality report is in `derivatives/neuralreport/report.html`.
+
+## Privacy and scope of earlier commits
+
+SNIRF measurement dates and times are fixed placeholders (1985-01-01 at midnight). The current tree excludes the original sourcedata collection, including MRI surfaces, MRI quality assets, perfusion and anatomical imaging. Earlier commits retain the former collection. The authors describe deriving CAT12 outputs from defaced T1w images. This release makes no independent privacy assessment of those historical images.
+
+## Ethics
+
+The authors state in the GIN README:
+
+> The study was carried out in accordance with the Declaration of Helsinki and was approved by the Institutional Review Board of the Department of Neurosciences, Imaging, and Clinical Sciences, University “G. D’Annunzio” of Chieti-Pescara, Italy. All participants gave written informed consent.

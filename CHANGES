@@ -1,9 +1,14 @@
+1.0.13	2026-12-26
+  - Document the fNIRS and gas subset, timing, omitted MRI material and GIN citation. Quote the full approval and consent statement.
+  - Replace acquisition dates and times in rebuilt SNIRF headers without changing optical samples. Add the fNIRS quality report.
+  - Clarify participant and event definitions and remove unrelated repository references from pipeline comments.
+
 1.0.12	2026-12-25
   - README: states the release scope (no MRI volumes, surfaces or QA assets in the current files), licence and ethics; removed text describing the former sourcedata/ folder.
   - SourceDatasets pins the source repository commit; local file paths and e-mail addresses removed from code/.
   - No recording or event file changed.
 
-1.0.11 2026-12-02
+1.0.11	2026-12-02
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
@@ -25,7 +30,7 @@
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.6
-  - Name changed to "fNIRS, fMRI and respiratory gases during checkerboard and breath-hold tasks in healthy adults (Rocco et al. 2026)" (was "Occipital fNIRS during visual checkerboard and breath-hold tasks inside MRI (Rocco et al. 2026)")
+  - Revised the title used at that time.
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
   - Citation line with the publication year added to README (for the EEGDash year field)
 
