@@ -1,3 +1,9 @@
+1.0.14	2026-12-27
+  - Distinguish projected fNIRS coordinates from the MRI surfaces and quality reports retained in earlier commits. Specify the task subset and gas coverage.
+  - Add the published NeuroImage citation alongside the GIN source and preprint.
+  - Document missing conversion inputs and omit unrelated project references from the census script.
+  - Regenerate the optical quality report for all 26 task recordings.
+
 1.0.13	2026-12-26
   - Document the fNIRS and gas subset, timing, omitted MRI material and GIN citation. Quote the full approval and consent statement.
   - Replace acquisition dates and times in rebuilt SNIRF headers without changing optical samples. Add the fNIRS quality report.
