@@ -8,6 +8,10 @@ Giulia Rocco and colleagues, [DOMRIBrain](https://gin.g-node.org/giuliarocco/DOM
 
 Please cite the GIN dataset and the [associated preprint](https://doi.org/10.64898/2026.08.10.743546). The [published article](https://doi.org/10.1016/j.neuroimage.2026.122290) reports the study in NeuroImage. Both DOIs refer to the study. The GIN commit identifies the dataset.
 
+## File layout
+
+Each participant directory contains a `nirs/` folder with SNIRF recordings, events, channels, optodes and coordinate metadata. Its `func/` folder holds the compressed gas tables and JSON sidecars. The root participant table describes the cohort. The two derivative folders contain the template montage and optical quality report.
+
 ## Scope and timing
 
 The 51 recordings comprise all 26 task SNIRF runs (4.8563 hours) and all 25 corresponding respiratory gas traces (5.0425 hours). The two modalities overlap in time. Each participant completed both tasks in 1 session. There are 13 breath-hold and 12 visual gas traces because the source lacks one visual trace. Resting-state acquisitions, original LabChart files and the authors’ quality reports are outside this subset. The authors excluded three participants from their fNIRS analysis for signal quality, but all 13 are included here.
@@ -19,7 +23,7 @@ The 51 recordings comprise all 26 task SNIRF runs (4.8563 hours) and all 25 corr
 
 ## Optical measurements
 
-The NIRx Borealis recorded light intensity at 14.7964 Hz. The conversion preserves the samples and sampling rate. Each run has 228 channels in volts, with 785 and 830 nm measurements for each of 114 source–detector pairs. The files list 15 sources and 25 detector indices, including eight short-separation detectors in addition to the 17 described for the long channels. The intended montage uses 54 long and 8 short pairs. The latter account for 16 wavelength rows. The other 52 pairs exceed 45 mm separation.
+The NIRx Borealis recorded light intensity at 14.7964 Hz (14.8 Hz rounded). The conversion preserves the samples and sampling rate. Each run has 228 channels in volts, with 785 and 830 nm measurements for each of 114 source–detector pairs. The files list 15 sources and 25 detector indices, including eight short-separation detectors in addition to the 17 described for the long channels. The intended montage uses 54 long and 8 short pairs. The 16 short-channel wavelength rows are already included in the 228 columns. Adding ShortChannelCount to NIRSChannelCount would count those rows twice and give an incorrect total of 244. The other 52 pairs exceed 45 mm separation.
 
 The 13 optode tables retain the source’s subject-space and template coordinates. The authors digitized one montage and projected it onto each participant’s MRI-derived scalp surface. The 13 coordinate sidecars describe that projection and give the fiducial positions. These sparse fNIRS coordinates are the result of registration. The surface meshes themselves are absent from this revision.
 

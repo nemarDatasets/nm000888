@@ -1,1 +1,1 @@
-2026-11-05T21:19:21Z goal300 convert lane review=/path/to/work/fnirs-bids-20261104/goal300/convert/review/gin_giuliarocco_domribrain.md load=LOAD_OK
+2026-11-05T21:19:21Z goal300 convert lane review=./workspace/fnirs-bids-20261104/goal300/convert/review/gin_giuliarocco_domribrain.md load=LOAD_OK

@@ -1,0 +1,399 @@
+{
+  "recordings": [
+    {
+      "path": "sub-03/nirs/sub-03_task-breathhold_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9872,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 667.189316320186,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-03/nirs/sub-03_task-visual_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9936,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 671.5146927631046,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-04/nirs/sub-04_task-visual_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9965,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 673.474628963802,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-04/nirs/sub-04_task-breathhold_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9895,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 668.7437484793599,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-07/nirs/sub-07_task-visual_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9966,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 673.5422129707226,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-07/nirs/sub-07_task-breathhold_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9897,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 668.878916493201,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-11/nirs/sub-11_task-visual_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 10025,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 677.5296693790382,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-11/nirs/sub-11_task-breathhold_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 10071,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 680.6385336973858,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-01/nirs/sub-01_task-breathhold_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9986,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 674.8938931091346,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-01/nirs/sub-01_task-visual_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9887,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 668.2030764239951,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-10/nirs/sub-10_task-visual_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 10128,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 684.4908220918602,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-10/nirs/sub-10_task-breathhold_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 10025,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 677.5296693790382,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-06/nirs/sub-06_task-breathhold_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9882,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 667.865156389392,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-06/nirs/sub-06_task-visual_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9929,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 671.0416047146604,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-08/nirs/sub-08_task-breathhold_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9861,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 666.4458922440593,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-08/nirs/sub-08_task-visual_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9930,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 671.109188721581,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-12/nirs/sub-12_task-visual_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9850,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 665.7024681679327,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-12/nirs/sub-12_task-breathhold_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9849,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 665.6348841610121,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-02/nirs/sub-02_task-visual_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 10104,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 682.8688059257657,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-02/nirs/sub-02_task-breathhold_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9889,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 668.3382444378362,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-05/nirs/sub-05_task-breathhold_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 10035,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 678.2055094482441,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-05/nirs/sub-05_task-visual_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 10126,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 684.3556540780189,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-13/nirs/sub-13_task-visual_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9893,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 668.6085804655187,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-13/nirs/sub-13_task-breathhold_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9823,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 663.8776999810765,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-09/nirs/sub-09_task-breathhold_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9870,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 667.0541483063448,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    },
+    {
+      "path": "sub-09/nirs/sub-09_task-visual_nirs.snirf",
+      "format": "snirf",
+      "n_samples": 9985,
+      "n_series": 228,
+      "fs": 14.7964,
+      "duration_s": 674.826309102214,
+      "n_pairs": 114,
+      "n_sources": 15,
+      "n_detectors": 25,
+      "wavelengths": [
+        785.0,
+        830.0
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "path": "participants.tsv"
+    }
+  ]
+}

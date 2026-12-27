@@ -5,7 +5,7 @@
   "C": {
    "base": "9f0d2da1d08dc73793300fa50984ee0d13c7d2be",
    "json_sha256": "ced794b649c8f5b5d9677587020a4d68abc3f6f0738558d84271ff2ad0a461c1",
-   "path": "/path/to/work/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000888.json",
+   "path": "./workspace/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000888.json",
    "ready_sha256": "b030d31b4f70cd6df78be6ce3e0a2791edf474029293c434ea762fe0cbe0a5f1"
   },
   "D": {
@@ -48,10 +48,10 @@
     "derivatives/fnirs-montage/sub-13/nirs/sub-13_space-fsaverage_optodes.tsv": "60acee0fce7fc1c15b75922c378db087e5f43553168afc0035dc12819e11747a"
    },
    "manifest_sha256": "2949fcc0e124d7c1ae79ceb32687e5b366629794c3d8c0cdf491560dc48ee73b",
-   "path": "/path/to/work/fnirs-bids-20261104/audit317/geom_d0_1111/prod/nm000888",
+   "path": "./workspace/fnirs-bids-20261104/audit317/geom_d0_1111/prod/nm000888",
    "qa": {
     "detail": "PASS entry tiers ['T2'] (entry code geomd0_v14, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
-    "pass_json": "/path/to/work/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json": "./workspace/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
     "pass_json_sha256": "d2cd6aa6fbaa80cae8c7ce454a2ecc242058ff008be531b720593b2cc4ab2904",
     "state": "pass"
    },
@@ -108,7 +108,7 @@
    "n_files": 33,
    "qa": {
     "detail": "PASS entry tiers ['T2'] (entry code geomd0_v14, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
-    "pass_json": "/path/to/work/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json": "./workspace/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
     "pass_json_sha256": "d2cd6aa6fbaa80cae8c7ce454a2ecc242058ff008be531b720593b2cc4ab2904",
     "state": "pass"
    },

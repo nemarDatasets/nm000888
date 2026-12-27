@@ -1,7 +1,7 @@
 # code/ of this NEMAR deposit
 
 - conversion/scripts/: the fnirs_bids converter based on commit dd4a9387d6 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/gin_giuliarocco_domribrain.json when one was used).
-- conversion/inputs/: the historical measurement inventory and initial plan. Preliminary estimates in the plan and review packet predate conversion. See the root README and participants.tsv for the released cohort.
+- conversion/inputs/: the inventory of 26 source task recordings and initial plan. Preliminary estimates in the plan and review packet predate conversion. See the root README and participants.tsv for the released cohort.
 - conversion/run.sh: archived invocation of the original optical converter. It expects a separate GIN source tree and a census row omitted for privacy. The deposited files alone cannot reproduce that invocation.
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
 - review/: historical checks for the original optical conversion, before the gas recordings and header revisions.
