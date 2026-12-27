@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "DOMRIBrain: calibrated fMRI with concurrent fNIRS and respiratory gas monitoring during visual stimulation",
+  "title": "fNIRS and respiratory gas subset: breath-hold and visual stimulation (DOMRIBrain)",
   "description": "Raw continuous-wave fNIRS and respiratory gas (expired CO2 and O2) recordings from 13 participants, acquired alongside calibrated fMRI during breath-hold and visual checkerboard stimulation tasks. The BIDS-NIRS subset contains SNIRF recordings, events, optode coordinates, gas traces and a template montage derivative. It supports comparison of fNIRS signals with quantitative fMRI-derived indices of visual cortex function. MRI images are excluded from this release.",
   "methods_description": "NIRx Borealis continuous-wave fNIRS recorded at about 14.8 Hz (785 and 830 nm; 228 channels including short-separation detectors). Participants completed a breath-hold task (ten 60 s cycles with 20 s breath holds) and a visual task (ten 31.8 s blocks of a 2 Hz reversing checkerboard alternating with fixation). Expired CO2 and O2 were sampled at 100 Hz.",
   "license": "CC0-1.0",

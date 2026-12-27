@@ -1,4 +1,4 @@
-# DOMRIBrain: calibrated fMRI with concurrent fNIRS and respiratory gas monitoring during visual stimulation
+# fNIRS and respiratory gas subset: breath-hold and visual stimulation (DOMRIBrain)
 
 This subset of DOMRIBrain contains raw continuous-wave fNIRS and respiratory gas recordings from 13 participants. The title refers to the full GIN study. This release excludes MRI images, cortical surfaces and MRI quality reports.
 
