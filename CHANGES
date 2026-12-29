@@ -1,4 +1,5 @@
 1.0.15	2026-12-27
+  - code/: neutral path in the deposit script (2026-12-28).
   - Marked 460 channel rows with almost no light and no heartbeat as bad, 450 of them in pairs beyond 45 mm; README describes them and the files left out (2026-12-28). No recording changed.
   - Described the directory layout and how short channels are counted.
   - Optical sidecars: internal annotations removed. Task recording inventory added; script paths portable.
