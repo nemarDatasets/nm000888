@@ -39,9 +39,10 @@
       "Version": "c2d0a5bba639fbd6256981ed3a78c90f9da3e8e8"
     }
   ],
-  "HowToAcknowledge": "Please cite Giulia Rocco and colleagues\u2019 DOMRIBrain dataset on GIN and the associated study (preprint doi:10.64898/2026.08.10.743546, published in NeuroImage doi:10.1016/j.neuroimage.2026.122290).",
+  "HowToAcknowledge": "Please cite Giulia Rocco and colleagues’ DOMRIBrain dataset on GIN and the associated study (preprint doi:10.64898/2026.08.10.743546, published in NeuroImage doi:10.1016/j.neuroimage.2026.122290).",
   "EthicsApprovals": [
-    "The study was carried out in accordance with the Declaration of Helsinki and was approved by the Institutional Review Board of the Department of Neurosciences, Imaging, and Clinical Sciences, University \u201cG. D\u2019Annunzio\u201d of Chieti-Pescara, Italy. All participants gave written informed consent."
+    "The study was carried out in accordance with the Declaration of Helsinki and was approved by the Institutional Review Board of the Department of Neurosciences, Imaging, and Clinical Sciences, University “G. D’Annunzio” of Chieti-Pescara, Italy. All participants gave written informed consent."
   ],
-  "Version": "1.0.15"
+  "Version": "1.0.15",
+  "DatasetDOI": "10.82901/nemar.nm000888"
 }
