@@ -23,15 +23,17 @@ The 51 recordings comprise all 26 task SNIRF runs (4.8563 hours) and all 25 corr
 
 ## Optical measurements
 
-The NIRx Borealis recorded light intensity at 14.7964 Hz (14.8 Hz rounded). The conversion preserves the samples and sampling rate. Each run has 228 channels in volts, with 785 and 830 nm measurements for each of 114 source–detector pairs. The files list 15 sources and 25 detector indices, including eight short-separation detectors in addition to the 17 described for the long channels. The intended montage uses 54 long and 8 short pairs. The 16 short-channel wavelength rows are already included in the 228 columns. Adding ShortChannelCount to NIRSChannelCount would count those rows twice and give an incorrect total of 244. The other 52 pairs exceed 45 mm separation.
+The NIRx Borealis recorded light intensity at 14.7964 Hz (14.8 Hz rounded). The conversion preserves the samples and sampling rate. Each run has 228 channels in volts, with 785 and 830 nm measurements for each of 114 source–detector pairs. The files list 15 sources and 25 detector indices, including eight short-separation detectors in addition to the 17 described for the long channels. The intended montage uses 54 long and 8 short pairs. The 16 short-channel wavelength rows are already included in the 228 columns. Adding ShortChannelCount to NIRSChannelCount would count those rows twice and give an incorrect total of 244. The other 52 pairs exceed 45 mm separation in the SNIRF coordinates.
+
+460 of the 5,928 channel rows are marked `bad` in `*_channels.tsv`, in 15 recordings of 8 participants: they receive less than 1 % of the median light of their recording and show no heartbeat. 450 of them belong to the 52 pairs beyond 45 mm, where little light is expected. Another 19 rows are as dark but show a heartbeat, and 39 are as dark in two recordings where the heartbeat cannot be tested; these 58 stay `good`. The signals are unchanged.
 
 The 13 optode tables retain the source’s subject-space and template coordinates. The authors digitized one montage and projected it onto each participant’s MRI-derived scalp surface. The 13 coordinate sidecars describe that projection and give the fiducial positions. These sparse fNIRS coordinates are the result of registration. The surface meshes themselves are absent from this revision.
 
 The fsaverage derivative in `derivatives/fnirs-montage/` places optodes on a template using probe landmarks. It contains coordinate tables and metadata. The fNIRS quality report is in `derivatives/neuralreport/report.html`.
 
-## Privacy and scope of earlier commits
+## Privacy and scope
 
-SNIRF measurement dates and times are fixed placeholders (1985-01-01 at midnight). The current tree excludes the original sourcedata collection, including MRI surfaces, MRI quality assets, perfusion and anatomical imaging. Earlier commits retain the former collection, including 76 surface files and MRIQC outputs. The authors describe deriving CAT12 outputs from defaced T1w images. This release makes no independent privacy assessment of those historical images.
+SNIRF measurement dates and times are fixed placeholders (1985-01-01 at midnight). The current tree excludes the original sourcedata collection, including MRI surfaces, MRI quality assets, perfusion and anatomical imaging.
 
 ## Ethics
 

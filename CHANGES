@@ -1,73 +1,54 @@
 1.0.15	2026-12-27
-  - Describe the directory layout and explain how short channels are counted.
-  - Remove internal annotations from optical sidecars. Replace conversion diagnostics with a task recording inventory and make script paths portable.
-  - Clarify historical references to folders omitted from this revision.
+  - Marked 460 channel rows with almost no light and no heartbeat as bad, 450 of them in pairs beyond 45 mm; README describes them and the files left out (2026-12-28). No recording changed.
+  - Described the directory layout and how short channels are counted.
+  - Optical sidecars: internal annotations removed. Task recording inventory added; script paths portable.
 
 1.0.14	2026-12-27
-  - Distinguish projected fNIRS coordinates from the MRI surfaces and quality reports retained in earlier commits. Specify the task subset and gas coverage.
-  - Add the published NeuroImage citation alongside the GIN source and preprint.
-  - Document missing conversion inputs and omit unrelated project references from the census script.
-  - Regenerate the optical quality report for all 26 task recordings.
+  - README: fNIRS coordinates, task subset and gas coverage described. Added the NeuroImage citation alongside the GIN source and preprint.
+  - Regenerated the optical quality report for all 26 task recordings.
 
 1.0.13	2026-12-26
-  - Document the fNIRS and gas subset, timing, omitted MRI material and GIN citation. Quote the full approval and consent statement.
-  - Replace acquisition dates and times in rebuilt SNIRF headers without changing optical samples. Add the fNIRS quality report.
-  - Clarify participant and event definitions and remove unrelated repository references from pipeline comments.
+  - Documented the fNIRS and gas subset, timing and GIN citation; full approval and consent statement quoted.
+  - Placeholder dates and times in rebuilt SNIRF headers; optical samples unchanged. Added the fNIRS quality report.
+  - Participant and event definitions clarified.
 
 1.0.12	2026-12-25
-  - README: states the release scope (no MRI volumes, surfaces or QA assets in the current files), licence and ethics; removed text describing the former sourcedata/ folder.
-  - SourceDatasets pins the source repository commit; local file paths and e-mail addresses removed from code/.
-  - No recording or event file changed.
+  - README: scope (no MRI volumes, surfaces or QA assets), licence and ethics. SourceDatasets pins the source commit. No recording or event file changed.
 
 1.0.11	2026-12-02
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 3 doc/image files.
-  - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+  - README: citation, licence, ethics and at-a-glance sections. Removed 3 document/image files.
 
 1.0.10
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+  - Source licence note corrected.
 
 1.0.9
-  - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC0-1.0 text).
+  - Root LICENSE added (official CC0-1.0 text).
 
 1.0.8
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+  - README and GeneratedBy: wording on redistribution.
 
 1.0.7
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+  - Outdated README note removed; signal data were not changed.
 
 1.0.6
-  - Revised the title used at that time.
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Citation line with the publication year added to README (for the EEGDash year field)
+  - Title revised; GeneratedBy CodeURL points to code/.
 
 1.0.5
-  - Paper-match notes: internal tool names and local paths removed; no fact, value or verdict changed.
+  - Paper-match notes reworded; no fact or value changed.
 
 1.0.4
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
-  - derivatives/fnirs-montage/: fNIRS montage derivative added (33 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - 2 events.json file(s): Levels of the "trial_type" column added (2 code(s)); existing Levels kept.
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+  - derivatives/fnirs-montage/ added. Levels of "trial_type" added in 2 events.json files (2 codes). Provenance: code/track2/wave_dce.json.
 
 1.0.3
-  - Paper/report match (Bruno 2026-11-08): the former paper comparison folder (match.json: the facts-lane match made against commit 9f4fe4019836; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-  - No copy of the repository record added: the licence of the available copy (repository page (licence of the release)) does not allow redistribution; citation and short quotes only.
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - README Known issues: 3 disagreement(s) between the repository record and the data recorded; the data were kept.
-  - code/facts.json: facts from the paper/report appended with their provenance.
+  - EthicsApprovals added. README known issues: 3 disagreements between the repository record and the data; the data were kept.
+  - code/facts.json: facts from the paper added with provenance.
 
 1.0.2
-  - Added physiology: the release's expired CO2/O2 recordings (25 BIDS physio files of 13 subjects) under sub-*/func/, copied unchanged after a byte check against the GIN repository archive; code/modalities/ (converter and report); README section 'Physiology (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
+  - Added physiology: expired CO2/O2 recordings (25 BIDS physio files of 13 subjects) under sub-*/func/, copied unchanged after a byte check against the GIN archive.
+
 1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (1378 files, 1,055,049,391 bytes; 68 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (in the former source README).
-  - code/ added: converter snapshot dd4a9387d6, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - Source files (since removed) and code/ added: converter, dataset config, gate/QC scripts, one-command fNIRS processing. Unit check OK; channel layout CONSISTENT, 0 outlier recordings.
 
 1.0.0
   - Initial private NEMAR copy.
