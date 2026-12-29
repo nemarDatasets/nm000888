@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "fNIRS and respiratory gas subset: breath-hold and visual stimulation (DOMRIBrain)",
-  "description": "This dataset provides raw continuous-wave fNIRS recordings and respiratory gas traces (expired CO2 and O2) from 13 participants. Each participant completed a breath-hold task and a visual stimulation task with a reversing checkerboard. It is a subset of the DOMRIBrain study, converted to BIDS-NIRS, and it excludes the MRI images and cortical surfaces. It includes optode coordinates and a template montage derivative.",
-  "methods_description": "fNIRS data were acquired with a NIRx Borealis system at about 14.8 Hz, using 785 and 830 nm wavelengths, 228 channels, and short-separation detectors. In the breath-hold task, participants held their breath for 20 s in each of ten 60 s cycles after a 60 s baseline. The visual task used ten 31.8 s blocks of a 2 Hz reversing checkerboard alternating with fixation. Expired CO2 and O2 were sampled at 100 Hz. The optode montage was digitized and projected onto each participant's MRI-derived scalp surface.",
+  "description": "A BIDS-NIRS subset of the DOMRIBrain study containing raw continuous-wave fNIRS recordings and respiratory gas (expired CO2 and O2) traces from 13 participants. Participants performed a breath-hold task and a visual stimulation task with a reversing checkerboard. MRI images and cortical surfaces are excluded. The data support comparison of fNIRS with fMRI-derived indices of brain function in the visual cortex.",
+  "methods_description": "fNIRS was recorded with a NIRx Borealis system at about 14.8 Hz using 785 and 830 nm wavelengths across 114 source-detector pairs, including short-separation channels. Respiratory gases were sampled at 100 Hz. The breath-hold task had ten 60 s cycles with 20 s breath holds after exhalation. The visual task had ten 31.8 s blocks of a 2 Hz reversing checkerboard alternating with fixation.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -116,13 +116,13 @@
       "term": "visual cortex"
     },
     {
-      "term": "hemodynamics"
-    },
-    {
       "term": "capnography"
     },
     {
       "term": "cerebrovascular reactivity"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -168,5 +168,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "855363dd9dc0713980e031139ae4da287cfdd4639e49ad64252c61054404c602"
+  "source_hash": "5f648f752dec78f1547954ccbe0ca648a3497d131056bb898a0a24e803b42755"
 }
