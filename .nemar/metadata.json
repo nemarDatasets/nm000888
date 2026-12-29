@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "fNIRS and respiratory gas subset: breath-hold and visual stimulation (DOMRIBrain)",
-  "description": "A BIDS-NIRS subset of the DOMRIBrain study containing raw continuous-wave fNIRS recordings and respiratory gas (expired CO2 and O2) traces from 13 participants. Participants performed a breath-hold task and a visual stimulation task with a reversing checkerboard. MRI images and cortical surfaces are excluded. The data support comparison of fNIRS with fMRI-derived indices of brain function in the visual cortex.",
-  "methods_description": "fNIRS was recorded with a NIRx Borealis system at about 14.8 Hz using 785 and 830 nm wavelengths across 114 source-detector pairs, including short-separation channels. Respiratory gases were sampled at 100 Hz. The breath-hold task had ten 60 s cycles with 20 s breath holds after exhalation. The visual task had ten 31.8 s blocks of a 2 Hz reversing checkerboard alternating with fixation.",
+  "description": "A BIDS-NIRS subset of the DOMRIBrain study containing raw continuous-wave fNIRS recordings and respiratory gas (expired CO2 and O2) traces from 13 participants. Each participant completed a breath-hold task and a visual stimulation task with a reversing checkerboard. The subset excludes MRI images and cortical surfaces, and includes a template montage and an optical quality report as derivatives.",
+  "methods_description": "fNIRS data were acquired with a NIRx Borealis system at about 14.8 Hz using 785 and 830 nm wavelengths, with 228 channels per run including short-separation channels. Respiratory gases were sampled at 100 Hz. The breath-hold task had ten 60 s cycles with 20 s breath holds. The visual task had ten 31.8 s blocks of a 2 Hz reversing checkerboard alternating with fixation.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -101,7 +101,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "breath-hold"
@@ -110,19 +113,10 @@
       "term": "visual stimulation"
     },
     {
-      "term": "respiratory gas"
+      "term": "respiratory gases"
     },
     {
       "term": "visual cortex"
-    },
-    {
-      "term": "capnography"
-    },
-    {
-      "term": "cerebrovascular reactivity"
-    },
-    {
-      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -154,7 +148,7 @@
     "nirs"
   ],
   "sizes": [
-    "1008 MB (53 files)"
+    "471 MB (27 files)"
   ],
   "formats": [
     ".gz",
@@ -168,5 +162,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5f648f752dec78f1547954ccbe0ca648a3497d131056bb898a0a24e803b42755"
+  "source_hash": "b749a3bb968397127c102ae0951d0779dd46d1145ec98ec02f763a1077d0c9ee"
 }
